@@ -1,0 +1,775 @@
+id,country,name_en,name_ru,name_tg,name_uz,lat,lon,qibla_deg,direction,page
+gagra,AB,Gagra,Гагра,,,43.28333,40.26667,181,south,https://1muslimapp.com/en/prayer-times/gagra/
+sukhum,AB,Sukhum,Сухум,,,43.01828,40.96427,183,south,https://1muslimapp.com/en/prayer-times/sukhum/
+abu-dhabi,AE,Abu Dhabi,Абу-Даби,,,24.4539,54.3773,260,west,https://1muslimapp.com/en/prayer-times/abu-dhabi/
+dubai,AE,Dubai,Дубай,,,25.2048,55.2708,258,west,https://1muslimapp.com/en/prayer-times/dubai/
+hatta,AE,Hatta,Хатта,,,24.79636,56.11948,261,west,https://1muslimapp.com/en/prayer-times/hatta/
+yerevan,AM,Yerevan,Ереван,,,40.17794,44.50047,193,south,https://1muslimapp.com/en/prayer-times/yerevan/
+wien,AT,Wien,Вена,,,48.21003,16.36345,137,south-east,https://1muslimapp.com/en/prayer-times/wien/
+baku,AZ,Baku,Баку,,,49.85314,40.37297,181,south,https://1muslimapp.com/en/prayer-times/baku/
+antwerpen,BE,Antwerpen,Антверпен,,,51.255,4.3842,124,south-east,https://1muslimapp.com/en/prayer-times/antwerpen/
+gent,BE,Gent,Гент,,,51.05434,3.71742,123,south-east,https://1muslimapp.com/en/prayer-times/gent/
+sofia,BG,Sofia,София,,,42.69531,23.15914,142,south-east,https://1muslimapp.com/en/prayer-times/sofia/
+brest,BY,Brest,Брест,,,52.09565,23.73503,152,south-east,https://1muslimapp.com/en/prayer-times/brest/
+gomel,BY,Gomel,Гомель,,,52.43908,30.9907,164,south,https://1muslimapp.com/en/prayer-times/gomel/
+minsk,BY,Minsk,Минск,,,53.90206,27.55885,159,south,https://1muslimapp.com/en/prayer-times/minsk/
+mogilev,BY,Mogilev,Могилев,,,53.90002,30.33087,164,south,https://1muslimapp.com/en/prayer-times/mogilev/
+prague,CZ,Prague,Прага,,,50.0875,14.42139,136,south-east,https://1muslimapp.com/en/prayer-times/prague/
+berlin,DE,Berlin,Берлин,,,52.52001,13.40495,137,south-east,https://1muslimapp.com/en/prayer-times/berlin/
+kiel,DE,Kiel,Киль,,,54.3228,10.12272,134,south-east,https://1muslimapp.com/en/prayer-times/kiel/
+chalon-sur-marne,FR,Chalon-sur-Marne,Шалон-сюр-Марн,,,48.95393,4.36724,122,south-east,https://1muslimapp.com/en/prayer-times/chalon-sur-marne/
+chartres,FR,Chartres,Шартр,,,48.44753,1.48825,118,south-east,https://1muslimapp.com/en/prayer-times/chartres/
+meaux,FR,Meaux,Мо,,,48.95483,2.87083,120,south-east,https://1muslimapp.com/en/prayer-times/meaux/
+melun,FR,Melun,Мелун,,,48.54211,2.6554,119,south-east,https://1muslimapp.com/en/prayer-times/melun/
+nogent-sur-seine,FR,Nogent-sur-Seine,Ножан-сюр-Сен,,,48.4926,3.4982,120,south-east,https://1muslimapp.com/en/prayer-times/nogent-sur-seine/
+paris,FR,Paris,Париж,,,48.86472,2.34901,119,south-east,https://1muslimapp.com/en/prayer-times/paris/
+akhaltsikhe,GE,Akhaltsikhe,Ахалцихе,,,41.6434,42.9934,188,south,https://1muslimapp.com/en/prayer-times/akhaltsikhe/
+batumi,GE,Batumi,Батуми,,,41.6168,41.6367,185,south,https://1muslimapp.com/en/prayer-times/batumi/
+marneuli,GE,Marneuli,Марнеули,,,41.47925,44.76245,193,south,https://1muslimapp.com/en/prayer-times/marneuli/
+tbilisi,GE,Tbilisi,Тбилиси,,,41.7151,44.8271,193,south,https://1muslimapp.com/en/prayer-times/tbilisi/
+tsalka,GE,Tsalka,Цалка,,,41.598,44.0947,191,south,https://1muslimapp.com/en/prayer-times/tsalka/
+jakarta,ID,Jakarta,Джакарта,,,-6.12143,106.77412,295,north-west,https://1muslimapp.com/en/prayer-times/jakarta/
+dublin,IE,Dublin,Дублин,,,53.35014,-6.26616,114,south-east,https://1muslimapp.com/en/prayer-times/dublin/
+shinjuku,JP,Shinjuku,Шинжуку,,,35.6938,139.7034,293,north-west,https://1muslimapp.com/en/prayer-times/shinjuku/
+bishkek,KG,Bishkek,Бишкек,,,42.87329,74.57044,245,south-west,https://1muslimapp.com/en/prayer-times/bishkek/
+jalal-abad,KG,Jalal-Abad,Джалал-Абад,,,40.9333,73.0,245,south-west,https://1muslimapp.com/en/prayer-times/jalal-abad/
+osh,KG,Osh,Ош,,,40.51385,72.81421,246,south-west,https://1muslimapp.com/en/prayer-times/osh/
+talas,KG,Talas,Талас,,,42.53133,72.23056,242,south-west,https://1muslimapp.com/en/prayer-times/talas/
+kyongju,KR,Kyongju,Кёнджи,,,35.8562,129.2247,287,west,https://1muslimapp.com/en/prayer-times/kyongju/
+aksay-kz,KZ,Aksay,Аксай,,,51.1678,52.995,204,south-west,https://1muslimapp.com/en/prayer-times/aksay-kz/
+aktau,KZ,Aktau,Актау,,,43.64085,51.19825,207,south-west,https://1muslimapp.com/en/prayer-times/aktau/
+aktobe,KZ,Aktobe,Актобе,,,50.28366,57.16685,212,south-west,https://1muslimapp.com/en/prayer-times/aktobe/
+almaty,KZ,Almaty,Алматы,,,43.22193,76.85161,247,south-west,https://1muslimapp.com/en/prayer-times/almaty/
+aralsk,KZ,Aralsk,Аральск,,,46.8032,61.6639,222,south-west,https://1muslimapp.com/en/prayer-times/aralsk/
+arkalyk,KZ,Arkalyk,Аркалык,,,50.2496,66.914,226,south-west,https://1muslimapp.com/en/prayer-times/arkalyk/
+astana,KZ,Astana,Астана,,,51.15829,71.47005,232,south-west,https://1muslimapp.com/en/prayer-times/astana/
+atbasar,KZ,Atbasar,Атбасар,,,51.8205,68.3637,227,south-west,https://1muslimapp.com/en/prayer-times/atbasar/
+atyrau,KZ,Atyrau,Атырау,,,47.09468,51.92354,205,south-west,https://1muslimapp.com/en/prayer-times/atyrau/
+ayagoz,KZ,Ayagoz,Аягоз,,,47.9756,80.4327,245,south-west,https://1muslimapp.com/en/prayer-times/ayagoz/
+baikonur,KZ,Baikonur,Байконур,,,45.6232,63.314,226,south-west,https://1muslimapp.com/en/prayer-times/baikonur/
+balkhash,KZ,Balkhash,Балхаш,,,46.8435,74.981,240,south-west,https://1muslimapp.com/en/prayer-times/balkhash/
+beyneu,KZ,Beyneu,Бейнеу,,,45.3222,55.1818,213,south-west,https://1muslimapp.com/en/prayer-times/beyneu/
+chapaev,KZ,Chapaev,Чапаев,,,50.2,51.16667,201,south,https://1muslimapp.com/en/prayer-times/chapaev/
+ekibastuz,KZ,Ekibastuz,Экибастуз,,,51.66667,75.36667,236,south-west,https://1muslimapp.com/en/prayer-times/ekibastuz/
+fort-shevchenko,KZ,Fort-Shevchenko,Форт-Шевченко,,,44.51667,50.26667,204,south-west,https://1muslimapp.com/en/prayer-times/fort-shevchenko/
+janatas,KZ,Janatas,Жанатас,,,43.5569,69.7352,238,south-west,https://1muslimapp.com/en/prayer-times/janatas/
+jezkazgan,KZ,Jezkazgan,Жезказган,,,47.7964,67.702,230,south-west,https://1muslimapp.com/en/prayer-times/jezkazgan/
+kandyagash,KZ,Kandyagash,Кандыагаш,,,49.458,57.4207,213,south-west,https://1muslimapp.com/en/prayer-times/kandyagash/
+karaganda,KZ,Karaganda,Караганда,,,49.8047,73.1094,235,south-west,https://1muslimapp.com/en/prayer-times/karaganda/
+karatau,KZ,Karatau,Каратау,,,43.178,70.4552,239,south-west,https://1muslimapp.com/en/prayer-times/karatau/
+kazaly,KZ,Kazaly,Казалы,,,45.7641,62.0999,224,south-west,https://1muslimapp.com/en/prayer-times/kazaly/
+khromtau,KZ,Khromtau,Хромтау,,,50.25028,58.43472,214,south-west,https://1muslimapp.com/en/prayer-times/khromtau/
+kokshetau,KZ,Kokshetau,Кокшетау,,,53.2948,69.4048,227,south-west,https://1muslimapp.com/en/prayer-times/kokshetau/
+konaev,KZ,Konaev,Конаев,,,43.8667,77.0514,246,south-west,https://1muslimapp.com/en/prayer-times/konaev/
+kostanay,KZ,Kostanay,Костанай,,,53.2198,63.6354,219,south-west,https://1muslimapp.com/en/prayer-times/kostanay/
+kulsary,KZ,Kulsary,Кульсары,,,46.9691,54.0068,209,south-west,https://1muslimapp.com/en/prayer-times/kulsary/
+kyzylorda,KZ,Kyzylorda,Кызылорда,,,44.8488,65.4823,230,south-west,https://1muslimapp.com/en/prayer-times/kyzylorda/
+makat,KZ,Makat,Макат,,,47.6441,53.3302,207,south-west,https://1muslimapp.com/en/prayer-times/makat/
+miyaly,KZ,Miyaly,Миялы,,,48.8841,53.7952,207,south-west,https://1muslimapp.com/en/prayer-times/miyaly/
+pavlodar,KZ,Pavlodar,Павлодар,,,52.2873,76.9674,237,south-west,https://1muslimapp.com/en/prayer-times/pavlodar/
+petropavl,KZ,Petropavl,Петропавловск,,,54.8732,69.1505,225,south-west,https://1muslimapp.com/en/prayer-times/petropavl/
+ridder,KZ,Ridder,Риддер,,,50.3382,83.5063,246,south-west,https://1muslimapp.com/en/prayer-times/ridder/
+rudny,KZ,Rudny,Рудный,,,52.9718,63.1128,218,south-west,https://1muslimapp.com/en/prayer-times/rudny/
+saryagash,KZ,Saryagash,Сарыагаш,,,41.4636,69.181,240,south-west,https://1muslimapp.com/en/prayer-times/saryagash/
+saryozek,KZ,Saryozek,Сарыозек,,,44.359,77.9682,246,south-west,https://1muslimapp.com/en/prayer-times/saryozek/
+satbayev,KZ,Satbayev,Сатпаев,,,47.9011,67.5461,230,south-west,https://1muslimapp.com/en/prayer-times/satbayev/
+saykyn,KZ,Saykyn,Сайхин,,,48.8162,46.7622,194,south,https://1muslimapp.com/en/prayer-times/saykyn/
+semey,KZ,Semey,Семей,,,50.4233,80.2508,243,south-west,https://1muslimapp.com/en/prayer-times/semey/
+shalkar,KZ,Shalkar,Шалкар,,,53.17722,68.51611,226,south-west,https://1muslimapp.com/en/prayer-times/shalkar/
+shardara,KZ,Shardara,Шардара,,,41.25472,67.96917,239,south-west,https://1muslimapp.com/en/prayer-times/shardara/
+shymkent,KZ,Shymkent,Шымкент,,,42.31667,69.58333,239,south-west,https://1muslimapp.com/en/prayer-times/shymkent/
+stepnogorsk,KZ,Stepnogorsk,Степногорск,,,52.3518,71.8853,231,south-west,https://1muslimapp.com/en/prayer-times/stepnogorsk/
+taldykorgan,KZ,Taldykorgan,Талдыкорган,,,45.0177,78.3804,246,south-west,https://1muslimapp.com/en/prayer-times/taldykorgan/
+taraz,KZ,Taraz,Тараз,,,42.8984,71.398,241,south-west,https://1muslimapp.com/en/prayer-times/taraz/
+turkestan,KZ,Turkestan,Туркестан,,,43.33333,68.25,236,south-west,https://1muslimapp.com/en/prayer-times/turkestan/
+uralsk,KZ,Uralsk,Уральск,,,51.2278,51.3865,201,south,https://1muslimapp.com/en/prayer-times/uralsk/
+usharal,KZ,Usharal,Ушарал,,,44.23333,76.85,245,south-west,https://1muslimapp.com/en/prayer-times/usharal/
+ust-kamenogorsk,KZ,Ust-Kamenogorsk,Усть-Каменогорск,,,49.9749,82.6017,245,south-west,https://1muslimapp.com/en/prayer-times/ust-kamenogorsk/
+zhairem,KZ,Zhairem,Жайрем,,,48.3301,70.1548,233,south-west,https://1muslimapp.com/en/prayer-times/zhairem/
+zhanakala,KZ,Zhanakala,Жангала,,,50.22414,73.7444,235,south-west,https://1muslimapp.com/en/prayer-times/zhanakala/
+zhanaozen,KZ,Zhanaozen,Жанаозен,,,43.3576,52.8435,210,south-west,https://1muslimapp.com/en/prayer-times/zhanaozen/
+zhanybek,KZ,Zhanybek,Жанибек,,,49.4173,46.8463,194,south,https://1muslimapp.com/en/prayer-times/zhanybek/
+zharkent,KZ,Zharkent,Жаркент,,,44.1665,80.0,249,west,https://1muslimapp.com/en/prayer-times/zharkent/
+zhetisay,KZ,Zhetisay,Жетисай,,,40.7722,68.328,240,south-west,https://1muslimapp.com/en/prayer-times/zhetisay/
+chisinau,MD,Chisinau,Кишинев,,,47.01031,28.86409,157,south-east,https://1muslimapp.com/en/prayer-times/chisinau/
+abakan,RU,Abakan,Абакан,Абакан,Abakan,53.71436,91.42493,251,west,https://1muslimapp.com/en/prayer-times/abakan/
+achkhoy-martan,RU,Achkhoy-Martan,Ачхой-Мартан,Ачхой-Мартан,Achxoy-Martan,43.1868,45.2906,194,south,https://1muslimapp.com/en/prayer-times/achkhoy-martan/
+adler,RU,Adler,Адлер,Адлер,Adler,43.43,39.92,180,south,https://1muslimapp.com/en/prayer-times/adler/
+adygeysk,RU,Adygeysk,Адыгейск,Адыгейск,Adigeysk,44.88592,39.18814,179,south,https://1muslimapp.com/en/prayer-times/adygeysk/
+agidel,RU,Agidel,Агидель,Агидель,Agidel,55.89904,53.93344,203,south-west,https://1muslimapp.com/en/prayer-times/agidel/
+agryz,RU,Agryz,Агрыз,Агрыз,Agriz,56.5113,53.0382,201,south,https://1muslimapp.com/en/prayer-times/agryz/
+agwali,RU,Agwali,Агвали,Агвали,Agvali,42.53909,46.12435,196,south,https://1muslimapp.com/en/prayer-times/agwali/
+akhmat-yurt,RU,Akhmat-yurt,Ахмат-юрт,Ахмат-юрт,Axmat-yurt,43.2227,46.2526,196,south,https://1muslimapp.com/en/prayer-times/akhmat-yurt/
+akhty,RU,Akhty,Ахты,Ахты,Axti,41.4584,47.7444,201,south,https://1muslimapp.com/en/prayer-times/akhty/
+aksay,RU,Aksay,Аксай,Аксай,Aksay,47.26966,39.86966,180,south,https://1muslimapp.com/en/prayer-times/aksay/
+aksubayevo,RU,Aksubayevo,Аксубаево,Аксубаево,Aksubayevo,54.8277,50.8382,198,south,https://1muslimapp.com/en/prayer-times/aksubayevo/
+aktanysh,RU,Aktanysh,Актаныш,Актаныш,Aktanish,55.71866,54.06855,203,south-west,https://1muslimapp.com/en/prayer-times/aktanysh/
+akusha,RU,Akusha,Акуша,Акуша,Akusha,42.27,47.34,199,south,https://1muslimapp.com/en/prayer-times/akusha/
+alexeyevskoye,RU,Alexeyevskoye,Алексеевское,Алексеевское,Alekseyevskoye,55.2945,50.1382,197,south,https://1muslimapp.com/en/prayer-times/alexeyevskoye/
+alibekotar,RU,Alibekotar,Алибекотар,Алибекотар,Alibekotar,43.64089,46.8617,197,south,https://1muslimapp.com/en/prayer-times/alibekotar/
+alkhan-kala,RU,Alkhan-Kala,Алхан-Кала,Алхан-Кала,Alxan-Kala,43.2582,45.5261,194,south,https://1muslimapp.com/en/prayer-times/alkhan-kala/
+alkhan-khutor,RU,Alkhan-Khutor,Алхан-Хутор,Алхан-Хутор,Alxan-Xutor,42.9687,46.351,196,south,https://1muslimapp.com/en/prayer-times/alkhan-khutor/
+alleroy,RU,Alleroy,Аллерой,Аллерой,Alleroy,43.0868,46.3045,196,south,https://1muslimapp.com/en/prayer-times/alleroy/
+almetyevsk,RU,Almetyevsk,Альметьевск,Альметьевск,Almetyevsk,54.89339,52.31666,201,south,https://1muslimapp.com/en/prayer-times/almetyevsk/
+alushta,RU,Alushta,Алушта,Алушта,Alushta,44.66554,34.36572,167,south,https://1muslimapp.com/en/prayer-times/alushta/
+anadyr,RU,Anadyr,Анадырь,Анадырь,Anadir,64.73366,177.51447,321,north-west,https://1muslimapp.com/en/prayer-times/anadyr/
+anapa,RU,Anapa,Анапа,Анапа,Anapa,44.8858,37.32016,174,south,https://1muslimapp.com/en/prayer-times/anapa/
+angarsk,RU,Angarsk,Ангарск,Ангарск,Angarsk,52.54,103.89,263,west,https://1muslimapp.com/en/prayer-times/angarsk/
+apastovo,RU,Apastovo,Апастово,Апастово,Apastovo,55.20144,48.50701,194,south,https://1muslimapp.com/en/prayer-times/apastovo/
+aprelevka,RU,Aprelevka,Апрелевка,Апрелевка,Aprelevka,55.545,37.065,175,south,https://1muslimapp.com/en/prayer-times/aprelevka/
+argun,RU,Argun,Аргун,Аргун,Argun,43.2927,45.8802,195,south,https://1muslimapp.com/en/prayer-times/argun/
+arkhangelsk,RU,Arkhangelsk,Архангельск,Архангельск,Arxangelsk,64.54691,40.56083,181,south,https://1muslimapp.com/en/prayer-times/arkhangelsk/
+armavir,RU,Armavir,Армавир,Армавир,Armavir,44.98745,41.11274,183,south,https://1muslimapp.com/en/prayer-times/armavir/
+arsk,RU,Arsk,Арск,Арск,Arsk,56.0878,49.9039,196,south,https://1muslimapp.com/en/prayer-times/arsk/
+artyom,RU,Artyom,Артём,Артём,Artyom,43.35,132.19,287,west,https://1muslimapp.com/en/prayer-times/artyom/
+assinovskaya,RU,Assinovskaya,Ассиновская,Ассиновская,Assinovskaya,43.2429,45.1846,193,south,https://1muslimapp.com/en/prayer-times/assinovskaya/
+astrakhan,RU,Astrakhan,Астрахань,Астрахань,Astraxan,46.3579,48.06119,198,south,https://1muslimapp.com/en/prayer-times/astrakhan/
+avtury,RU,Avtury,Автуры,Автуры,Avturi,43.1591,46.0051,195,south,https://1muslimapp.com/en/prayer-times/avtury/
+azeevo,RU,Azeevo,Азеево,Азеево,Azeyevo,54.67035,41.98598,184,south,https://1muslimapp.com/en/prayer-times/azeevo/
+aznakayevo,RU,Aznakayevo,Азнакаево,Азнакаево,Aznakayevo,54.8443,53.1216,202,south,https://1muslimapp.com/en/prayer-times/aznakayevo/
+babayurt,RU,Babayurt,Бабаюрт,Бабаюрт,Babayurt,43.6,46.78,197,south,https://1muslimapp.com/en/prayer-times/babayurt/
+bachi-yurt,RU,Bachi-Yurt,Бачи-Юрт,Бачи-Юрт,Bachi-Yurt,43.2179,46.1966,196,south,https://1muslimapp.com/en/prayer-times/bachi-yurt/
+bakhchysarai,RU,Bakhchysarai,Багъчасарай,Багъчасарай,Bagʼchasaray,44.75552,33.79704,166,south,https://1muslimapp.com/en/prayer-times/bakhchysarai/
+baksan,RU,Baksan,Баксан,Баксан,Baksan,43.68,43.53,189,south,https://1muslimapp.com/en/prayer-times/baksan/
+balabanovo,RU,Balabanovo,Балабаново,Балабаново,Balabanovo,55.1822,36.6614,175,south,https://1muslimapp.com/en/prayer-times/balabanovo/
+balashikha,RU,Balashikha,Балашиха,Балашиха,Balashixa,55.7963,37.9382,177,south,https://1muslimapp.com/en/prayer-times/balashikha/
+baltasi,RU,Baltasi,Балтаси,Балтаси,Baltasi,56.3399,50.2645,197,south,https://1muslimapp.com/en/prayer-times/baltasi/
+bamut,RU,Bamut,Бамут,Бамут,Bamut,43.162,45.1982,193,south,https://1muslimapp.com/en/prayer-times/bamut/
+barnaul,RU,Barnaul,Барнаул,Барнаул,Barnaul,53.35294,83.76992,244,south-west,https://1muslimapp.com/en/prayer-times/barnaul/
+bavly,RU,Bavly,Бавлы,Бавлы,Bavli,54.3943,53.305,203,south-west,https://1muslimapp.com/en/prayer-times/bavly/
+baymak,RU,Baymak,Баймак,Баймак,Baymak,52.59781,58.30814,212,south-west,https://1muslimapp.com/en/prayer-times/baymak/
+bazarnye-mataki,RU,Bazarnye Mataki,Базарные Матаки,Базарные Матаки,Bazarniye Mataki,54.8996,49.9809,197,south,https://1muslimapp.com/en/prayer-times/bazarnye-mataki/
+belebey,RU,Belebey,Белебей,Белебей,Belebey,54.10901,54.10753,204,south-west,https://1muslimapp.com/en/prayer-times/belebey/
+belgorod,RU,Belgorod,Белгород,Белгород,Belgorod,50.59845,36.59804,174,south,https://1muslimapp.com/en/prayer-times/belgorod/
+belidzhi,RU,Belidzhi,Белиджи,Белиджи,Beliji,41.88,48.4,202,south,https://1muslimapp.com/en/prayer-times/belidzhi/
+belogorsk,RU,Belogorsk,Къарасувбазар,Къарасувбазар,Kʼarasuvbazar,45.0578,34.6051,168,south,https://1muslimapp.com/en/prayer-times/belogorsk/
+beloretsk,RU,Beloretsk,Белорецк,Белорецк,Beloretsk,53.96698,58.40702,211,south-west,https://1muslimapp.com/en/prayer-times/beloretsk/
+belousovo,RU,Belousovo,Белоусово,Белоусово,Belousovo,55.0914,36.6736,175,south,https://1muslimapp.com/en/prayer-times/belousovo/
+berkat-yurt,RU,Berkat-Yurt,Беркат-Юрт,Беркат-Юрт,Berkat-Yurt,43.3258,45.8212,195,south,https://1muslimapp.com/en/prayer-times/berkat-yurt/
+berezovsky,RU,Beryozovsky (Sverdlovsk Oblast),Берёзовский (Свердловская область),Берёзовский (вилояти Свердловск),Beryozovskiy (Sverdlovsk viloyati),56.9095,60.8181,212,south-west,https://1muslimapp.com/en/prayer-times/berezovsky/
+bikin,RU,Bikin,Бикин,Бикин,Bikin,46.82609,134.24886,288,west,https://1muslimapp.com/en/prayer-times/bikin/
+birobidzhan,RU,Birobidzhan,Биробиджан,Биробиджан,Birobijan,48.78162,132.9181,287,west,https://1muslimapp.com/en/prayer-times/birobidzhan/
+birsk,RU,Birsk,Бирск,Бирск,Birsk,55.41753,55.53072,205,south-west,https://1muslimapp.com/en/prayer-times/birsk/
+blagodarny,RU,Blagodarny,Благодарный,Благодарный,Blagodarniy,45.10173,43.43615,188,south,https://1muslimapp.com/en/prayer-times/blagodarny/
+blagoveshchensk,RU,Blagoveshchensk,Благовещенск,Благовещенск,Blagoveshchensk,50.27207,127.53986,282,west,https://1muslimapp.com/en/prayer-times/blagoveshchensk/
+bogatye-saby,RU,Bogatye Saby,Богатые Сабы,Богатые Сабы,Bogatiye Sabi,56.004,50.5042,197,south,https://1muslimapp.com/en/prayer-times/bogatye-saby/
+bol-shaya-atnya,RU,Bol'shaya Atnya,Большая Атня,Большая Атня,Bolshaya Atnya,56.2446,49.5051,196,south,https://1muslimapp.com/en/prayer-times/bol-shaya-atnya/
+bolgar,RU,Bolgar,Болгар,Болгар,Bolgar,54.961,49.0883,195,south,https://1muslimapp.com/en/prayer-times/bolgar/
+bolshiye-kaybitsy,RU,Bolshiye Kaybitsy,Большие Кайбицы,Большие Кайбицы,Bolshiye Kaybitsi,55.3958,48.2382,194,south,https://1muslimapp.com/en/prayer-times/bolshiye-kaybitsy/
+bolshoy-kamen,RU,Bolshoy Kamen,Большой Камень,Большой Камень,Bolshoy Kamen,43.12,132.35,288,west,https://1muslimapp.com/en/prayer-times/bolshoy-kamen/
+borovsk,RU,Borovsk,Боровск,Боровск,Borovsk,55.21,36.49,174,south,https://1muslimapp.com/en/prayer-times/borovsk/
+botlikh,RU,Botlikh,Ботлих,Ботлих,Botlix,42.66882,46.20882,196,south,https://1muslimapp.com/en/prayer-times/botlikh/
+botlikh-district,RU,Botlikh district,Ботлихский район,Ботлихский район,Botlixskiy rayon,42.66928,46.20543,196,south,https://1muslimapp.com/en/prayer-times/botlikh-district/
+braguny,RU,Braguny,Брагуны,Брагуны,Braguni,43.4403,46.1015,195,south,https://1muslimapp.com/en/prayer-times/braguny/
+bratsk,RU,Bratsk,Братск,Братск,Bratsk,56.17054,101.61071,259,west,https://1muslimapp.com/en/prayer-times/bratsk/
+bronnitsy,RU,Bronnitsy,Бронницы,Бронницы,Bronnitsi,55.425,38.264,177,south,https://1muslimapp.com/en/prayer-times/bronnitsy/
+bryansk,RU,Bryansk,Брянск,Брянск,Bryansk,53.26376,34.38425,170,south,https://1muslimapp.com/en/prayer-times/bryansk/
+budyonnovsk,RU,Budyonnovsk,Буденновск,Буденновск,Budennovsk,44.79124,44.15357,190,south,https://1muslimapp.com/en/prayer-times/budyonnovsk/
+bugulma,RU,Bugulma,Бугульма,Бугульма,Bugulma,54.52313,52.82434,202,south,https://1muslimapp.com/en/prayer-times/bugulma/
+buinsk,RU,Buinsk,Буинск,Буинск,Buinsk,54.974,48.28312,194,south,https://1muslimapp.com/en/prayer-times/buinsk/
+buynaksk,RU,Buynaksk,Буйнакск,Буйнакск,Buynaksk,42.81785,47.12387,198,south,https://1muslimapp.com/en/prayer-times/buynaksk/
+cheboksary,RU,Cheboksary,Чебоксары,Чебоксары,Cheboksari,56.11673,47.26275,192,south,https://1muslimapp.com/en/prayer-times/cheboksary/
+chekhov,RU,Chekhov,Чехов,Чехов,Chexov,55.143,37.455,176,south,https://1muslimapp.com/en/prayer-times/chekhov/
+chelyabinsk,RU,Chelyabinsk,Челябинск,Челябинск,Chelyabinsk,55.16454,61.43711,214,south-west,https://1muslimapp.com/en/prayer-times/chelyabinsk/
+cheremshan,RU,Cheremshan,Черемшан,Черемшан,Cheremshan,54.6443,51.5609,200,south,https://1muslimapp.com/en/prayer-times/cheremshan/
+cherkessk,RU,Cherkessk,Черкесск,Черкесск,Cherkessk,44.22711,42.05909,185,south,https://1muslimapp.com/en/prayer-times/cherkessk/
+chernomorskoye,RU,Chernomorskoye,Черноморское,Черноморское,Chernomorskoye,45.50198,32.68514,164,south,https://1muslimapp.com/en/prayer-times/chernomorskoye/
+chervlennaya,RU,Chervlennaya,Червленная,Червленная,Chervlennaya,43.5018,45.8892,195,south,https://1muslimapp.com/en/prayer-times/chervlennaya/
+chervlennye-buruny,RU,Chervlennye Buruny,Червленные Буруны,Червленные Буруны,Chervlenniye Buruni,44.16134,45.62275,194,south,https://1muslimapp.com/en/prayer-times/chervlennye-buruny/
+chiri-yurt,RU,Chiri-Yurt,Чири-Юрт,Чири-Юрт,Chiri-Yurt,43.0866,45.7442,195,south,https://1muslimapp.com/en/prayer-times/chiri-yurt/
+chirkey,RU,Chirkey,Чиркей,Чиркей,Chirkey,42.97,46.98,198,south,https://1muslimapp.com/en/prayer-times/chirkey/
+chishmy,RU,Chishmy,Чишмы,Чишмы,Chishmi,54.57676,55.37361,206,south-west,https://1muslimapp.com/en/prayer-times/chishmy/
+chistopol,RU,Chistopol,Чистополь,Чистополь,Chistopol,55.3611,50.6882,198,south,https://1muslimapp.com/en/prayer-times/chistopol/
+chita,RU,Chita,Чита,Чита,Chita,52.05122,113.47129,271,west,https://1muslimapp.com/en/prayer-times/chita/
+dagestanskiye-ogni,RU,Dagestanskiye Ogni,Дагестанские Огни,Дагестанские Огни,Dagestanskiye Ogni,42.1167,48.1933,201,south,https://1muslimapp.com/en/prayer-times/dagestanskiye-ogni/
+davlekanovo,RU,Davlekanovo,Давлеканово,Давлеканово,Davlekanovo,54.21296,55.03057,205,south-west,https://1muslimapp.com/en/prayer-times/davlekanovo/
+dedovsk,RU,Dedovsk,Дедовск,Дедовск,Dedovsk,55.8703,37.1245,176,south,https://1muslimapp.com/en/prayer-times/dedovsk/
+derbent,RU,Derbent,Дербент,Дербент,Derbent,42.06831,48.28951,202,south,https://1muslimapp.com/en/prayer-times/derbent/
+dmitrov,RU,Dmitrov,Дмитров,Дмитров,Dmitrov,56.344,37.52,176,south,https://1muslimapp.com/en/prayer-times/dmitrov/
+dolgoprudny,RU,Dolgoprudny,Долгопрудный,Долгопрудный,Dolgoprudniy,55.934,37.514,176,south,https://1muslimapp.com/en/prayer-times/dolgoprudny/
+domodedovo,RU,Domodedovo,Домодедово,Домодедово,Domodedovo,55.441,37.75,177,south,https://1muslimapp.com/en/prayer-times/domodedovo/
+dubna,RU,Dubna,Дубна,Дубна,Dubna,56.732,37.167,176,south,https://1muslimapp.com/en/prayer-times/dubna/
+dylym,RU,Dylym,Дылым,Дылым,Dilim,43.06899,46.63573,197,south,https://1muslimapp.com/en/prayer-times/dylym/
+dyubek,RU,Dyubek,Дюбек,Дюбек,Dyubek,42.02224,47.96763,201,south,https://1muslimapp.com/en/prayer-times/dyubek/
+dyurtyuli,RU,Dyurtyuli,Дюртюли,Дюртюли,Dyurtyuli,55.48529,54.87347,204,south-west,https://1muslimapp.com/en/prayer-times/dyurtyuli/
+dzerzhinsky,RU,Dzerzhinsky,Дзержинский,Дзержинский,Dzerjinskiy,55.63,37.85,177,south,https://1muslimapp.com/en/prayer-times/dzerzhinsky/
+dzhalil,RU,Dzhalil,Джалиль,Джалиль,Jalil,55.03,52.73,201,south,https://1muslimapp.com/en/prayer-times/dzhalil/
+dzhalka,RU,Dzhalka,Джалка,Джалка,Jalka,43.3212,45.992,195,south,https://1muslimapp.com/en/prayer-times/dzhalka/
+dzhankoi,RU,Dzhankoi,Джанкой,Джанкой,Jankoy,45.70957,34.3584,168,south,https://1muslimapp.com/en/prayer-times/dzhankoi/
+ekazhevo,RU,Ekazhevo,Экажево,Экажево,Ekajevo,43.21,44.82,192,south,https://1muslimapp.com/en/prayer-times/ekazhevo/
+elbrus,RU,Elbrus,Эльбрус,Эльбрус,Elbrus,43.25583,42.64583,187,south,https://1muslimapp.com/en/prayer-times/elbrus/
+elektrostal,RU,Elektrostal,Электросталь,Электросталь,Elektrostal,55.7847,38.4447,178,south,https://1muslimapp.com/en/prayer-times/elektrostal/
+elista,RU,Elista,Элиста,Элиста,Elista,46.31539,44.2794,190,south,https://1muslimapp.com/en/prayer-times/elista/
+enem,RU,Enem,Энем,Энем,Enem,44.92491,38.88987,178,south,https://1muslimapp.com/en/prayer-times/enem/
+engels,RU,Engels,Энгельс,Энгельс,Engels,51.5,46.12,192,south,https://1muslimapp.com/en/prayer-times/engels/
+eski-qirim,RU,Eski Qirim,Старый Крым,Старый Крым,Stariy Krim,45.03884,35.0885,169,south,https://1muslimapp.com/en/prayer-times/eski-qirim/
+feodosia,RU,Feodosia,Феодосия,Феодосия,Feodosiya,45.052,35.34309,170,south,https://1muslimapp.com/en/prayer-times/feodosia/
+fryazino,RU,Fryazino,Фрязино,Фрязино,Fryazino,55.9606,38.0456,177,south,https://1muslimapp.com/en/prayer-times/fryazino/
+gagatli,RU,Gagatli,Гагатли,Гагатли,Gagatli,42.80106,46.29074,196,south,https://1muslimapp.com/en/prayer-times/gagatli/
+galain-chazh,RU,Galain-Chazh,Галанчож,Галанчож,Galanchoj,42.8833,45.3,194,south,https://1muslimapp.com/en/prayer-times/galain-chazh/
+gaziyurt,RU,Gaziyurt,Газиюрт,Газиюрт,Gaziyurt,43.41759,47.07257,198,south,https://1muslimapp.com/en/prayer-times/gaziyurt/
+gekhi,RU,Gekhi,Гехи,Гехи,Gexi,43.1637,45.4747,194,south,https://1muslimapp.com/en/prayer-times/gekhi/
+gekhi-chu,RU,Gekhi-Chu,Гехи-Чу,Гехи-Чу,Gexi-Chu,43.0958,45.4071,194,south,https://1muslimapp.com/en/prayer-times/gekhi-chu/
+gerga,RU,Gerga,Герга,Герга,Gerga,42.34905,47.95992,201,south,https://1muslimapp.com/en/prayer-times/gerga/
+germenchuk,RU,Germenchuk,Герменчук,Герменчук,Germenchuk,43.1879,45.922,195,south,https://1muslimapp.com/en/prayer-times/germenchuk/
+gertma,RU,Gertma,Гертма,Гертма,Gertma,42.99486,46.74677,197,south,https://1muslimapp.com/en/prayer-times/gertma/
+golitsyno,RU,Golitsyno,Голицыно,Голицыно,Golitsino,55.615,36.987,175,south,https://1muslimapp.com/en/prayer-times/golitsyno/
+goragorsky,RU,Goragorsky,Горагорск,Горагорск,Goragorsk,43.5008,45.0816,193,south,https://1muslimapp.com/en/prayer-times/goragorsky/
+gorno-altaysk,RU,Gorno-Altaysk,Горно-Алтайск,Горно-Алтайск,Gorno-Altaysk,51.9419,85.97194,247,south-west,https://1muslimapp.com/en/prayer-times/gorno-altaysk/
+gornopravdinsk,RU,Gornopravdinsk,Горноправдинск,Горноправдинск,Gornopravdinsk,60.05934,69.9244,222,south-west,https://1muslimapp.com/en/prayer-times/gornopravdinsk/
+gorodishche,RU,Gorodishche,Городище,Городище,Gorodishche,53.2791,45.6961,190,south,https://1muslimapp.com/en/prayer-times/gorodishche/
+goyty,RU,Goyty,Гойты,Гойты,Goyti,43.1627,45.6199,194,south,https://1muslimapp.com/en/prayer-times/goyty/
+grozny,RU,Grozny,Грозный,Грозный,Grozniy,43.31778,45.69491,194,south,https://1muslimapp.com/en/prayer-times/grozny/
+gubkinsky,RU,Gubkinsky,Губкинский,Губкинский,Gubkinskiy,64.44324,76.47478,227,south-west,https://1muslimapp.com/en/prayer-times/gubkinsky/
+gudermes,RU,Gudermes,Гудермес,Гудермес,Gudermes,43.3546,46.1026,195,south,https://1muslimapp.com/en/prayer-times/gudermes/
+gunib,RU,Gunib,Гуниб,Гуниб,Gunib,42.38596,46.9629,198,south,https://1muslimapp.com/en/prayer-times/gunib/
+igarka,RU,Igarka,Игарка,Игарка,Igarka,67.46449,86.57774,236,south-west,https://1muslimapp.com/en/prayer-times/igarka/
+iglino,RU,Iglino,Иглино,Иглино,Iglino,54.84,56.42,207,south-west,https://1muslimapp.com/en/prayer-times/iglino/
+inderka,RU,Inderka,Индерка,Индерка,Inderka,53.2459,46.2561,191,south,https://1muslimapp.com/en/prayer-times/inderka/
+irkutsk,RU,Irkutsk,Иркутск,Иркутск,Irkutsk,52.28634,104.30474,264,west,https://1muslimapp.com/en/prayer-times/irkutsk/
+ishcherskaya,RU,Ishcherskaya,Ищерская,Ищерская,Ishcherskaya,43.712,45.1357,193,south,https://1muslimapp.com/en/prayer-times/ishcherskaya/
+ishimbay,RU,Ishimbay,Ишимбай,Ишимбай,Ishimbay,53.45463,56.04395,207,south-west,https://1muslimapp.com/en/prayer-times/ishimbay/
+issa,RU,Issa,Исса,Исса,Issa,53.8628,44.8558,189,south,https://1muslimapp.com/en/prayer-times/issa/
+istra,RU,Istra,Истра,Истра,Istra,55.9144,36.86,175,south,https://1muslimapp.com/en/prayer-times/istra/
+ivanovo,RU,Ivanovo,Иваново,Иваново,Ivanovo,57.00383,40.97493,182,south,https://1muslimapp.com/en/prayer-times/ivanovo/
+ivanteyevka,RU,Ivanteyevka,Ивантеевка,Ивантеевка,Ivanteyevka,55.9711,37.9208,177,south,https://1muslimapp.com/en/prayer-times/ivanteyevka/
+izberbash,RU,Izberbash,Избербаш,Избербаш,Izberbash,42.56793,47.87588,200,south,https://1muslimapp.com/en/prayer-times/izberbash/
+izhevsk,RU,Izhevsk,Ижевск,Ижевск,Ijevsk,56.86101,53.23236,201,south,https://1muslimapp.com/en/prayer-times/izhevsk/
+kaliningrad,RU,Kaliningrad,Калининград,Калининград,Kaliningrad,54.7093,20.45163,149,south-east,https://1muslimapp.com/en/prayer-times/kaliningrad/
+kalinovskaya,RU,Kalinovskaya,Калиновская,Калиновская,Kalinovskaya,43.5752,45.5186,194,south,https://1muslimapp.com/en/prayer-times/kalinovskaya/
+kaluga,RU,Kaluga,Калуга,Калуга,Kaluga,54.55047,36.285,174,south,https://1muslimapp.com/en/prayer-times/kaluga/
+kamenka,RU,Kamenka,Каменка,Каменка,Kamenka,53.1863,44.0123,187,south,https://1muslimapp.com/en/prayer-times/kamenka/
+kamensk-shakhtinsky,RU,Kamensk-Shakhtinsky,Каменск-Шахтинский,Каменск-Шахтинский,Kamensk-Shaxtinskiy,48.3096,40.2458,181,south,https://1muslimapp.com/en/prayer-times/kamensk-shakhtinsky/
+kamskoye-ustye,RU,Kamskoye Ustye,Камское Устье,Камское Устье,Kamskoye Ustye,55.1952,49.3217,196,south,https://1muslimapp.com/en/prayer-times/kamskoye-ustye/
+kandry,RU,Kandry,Кандры,Кандры,Kandri,54.55464,54.10714,204,south-west,https://1muslimapp.com/en/prayer-times/kandry/
+karabudakhkent,RU,Karabudakhkent,Карабудахкент,Карабудахкент,Karabudaxkent,42.71,47.57,199,south,https://1muslimapp.com/en/prayer-times/karabudakhkent/
+karabulak,RU,Karabulak,Карабулак,Карабулак,Karabulak,43.3095,44.9103,193,south,https://1muslimapp.com/en/prayer-times/karabulak/
+karachaevsk,RU,Karachaevsk,Карачаевск,Карачаевск,Karachayevsk,43.77207,41.91427,185,south,https://1muslimapp.com/en/prayer-times/karachaevsk/
+kargalinskaya,RU,Kargalinskaya,Каргалинская,Каргалинская,Kargalinskaya,43.7417,46.4769,196,south,https://1muslimapp.com/en/prayer-times/kargalinskaya/
+karmaskaly,RU,Karmaskaly,Кармаскалы,Кармаскалы,Karmaskali,54.36277,56.15934,207,south-west,https://1muslimapp.com/en/prayer-times/karmaskaly/
+kashira,RU,Kashira,Кашира,Кашира,Kashira,54.8344,38.1514,177,south,https://1muslimapp.com/en/prayer-times/kashira/
+kasimov,RU,Kasimov,Касимов,Касимов,Kasimov,54.93489,41.29875,182,south,https://1muslimapp.com/en/prayer-times/kasimov/
+kaspiysk,RU,Kaspiysk,Каспийск,Каспийск,Kaspiysk,42.87349,47.64038,199,south,https://1muslimapp.com/en/prayer-times/kaspiysk/
+kasumkent,RU,Kasumkent,Касумкент,Касумкент,Kasumkent,41.67,48.15,202,south,https://1muslimapp.com/en/prayer-times/kasumkent/
+kazan,RU,Kazan,Казань,Казань,Qozon,55.82908,49.0668,195,south,https://1muslimapp.com/en/prayer-times/kazan/
+kazbekovsky-district,RU,Kazbekovsky district,Казбековский район,Казбековский район,Kazbekovskiy rayon,43.0685,46.6383,197,south,https://1muslimapp.com/en/prayer-times/kazbekovsky-district/
+kemerovo,RU,Kemerovo,Кемерово,Кемерово,Kemerovo,55.34373,86.06343,244,south-west,https://1muslimapp.com/en/prayer-times/kemerovo/
+kerch,RU,Kerch,Керчь,Керчь,Kerch,45.30539,36.37479,172,south,https://1muslimapp.com/en/prayer-times/kerch/
+khabarovsk,RU,Khabarovsk,Хабаровск,Хабаровск,Xabarovsk,48.51556,135.10113,288,west,https://1muslimapp.com/en/prayer-times/khabarovsk/
+khanty-mansiysk,RU,Khanty-Mansiysk,Ханты-Мансийск,Ханты-Мансийск,Xanti-Mansiysk,61.00885,69.0372,220,south-west,https://1muslimapp.com/en/prayer-times/khanty-mansiysk/
+khanymei,RU,Khanymei,Ханымея,Ханымея,Xanimeya,63.72451,75.97536,227,south-west,https://1muslimapp.com/en/prayer-times/khanymei/
+kharachoy,RU,Kharachoy,Харачой,Харачой,Xarachoy,42.906,46.1381,196,south,https://1muslimapp.com/en/prayer-times/kharachoy/
+khasavyurt,RU,Khasavyurt,Хасавюрт,Хасавюрт,Xasavyurt,43.25594,46.589,197,south,https://1muslimapp.com/en/prayer-times/khasavyurt/
+khebda,RU,Khebda,Хебда,Хебда,Xebda,42.4448,46.54222,197,south,https://1muslimapp.com/en/prayer-times/khebda/
+khimki,RU,Khimki,Химки,Химки,Ximki,55.897,37.4297,176,south,https://1muslimapp.com/en/prayer-times/khimki/
+khunzakh,RU,Khunzakh,Хунзах,Хунзах,Xunzax,42.54756,46.70701,197,south,https://1muslimapp.com/en/prayer-times/khunzakh/
+kichi-gamri,RU,Kichi-Gamri,Кичи-Гамри,Кичи-Гамри,Kichi-Gamri,42.31496,47.71149,200,south,https://1muslimapp.com/en/prayer-times/kichi-gamri/
+kinel,RU,Kinel,Кинель,Кинель,Kinel,53.22,50.63,199,south,https://1muslimapp.com/en/prayer-times/kinel/
+kirov,RU,Kirov,Киров,Киров,Kirov,58.60324,49.667,195,south,https://1muslimapp.com/en/prayer-times/kirov/
+kislovodsk,RU,Kislovodsk,Кисловодск,Кисловодск,Kislovodsk,43.90561,42.72819,187,south,https://1muslimapp.com/en/prayer-times/kislovodsk/
+kisva,RU,Kisva,Кисьва,Кисьва,Kisva,54.09091,39.79199,180,south,https://1muslimapp.com/en/prayer-times/kisva/
+kizilyurt,RU,Kizilyurt,Кизилюрт,Кизилюрт,Kizilyurt,43.20559,46.86712,197,south,https://1muslimapp.com/en/prayer-times/kizilyurt/
+kizlyar,RU,Kizlyar,Кизляр,Кизляр,Kizlyar,43.8451,46.70187,196,south,https://1muslimapp.com/en/prayer-times/kizlyar/
+klekotki,RU,Klekotki,Клекотки,Клекотки,Klekotki,53.88406,38.84928,178,south,https://1muslimapp.com/en/prayer-times/klekotki/
+klimovsk,RU,Klimovsk,Климовск,Климовск,Klimovsk,55.3631,37.5299,176,south,https://1muslimapp.com/en/prayer-times/klimovsk/
+klin,RU,Klin,Клин,Клин,Klin,56.332,36.728,175,south,https://1muslimapp.com/en/prayer-times/klin/
+kochubey,RU,Kochubey,Кочубей,Кочубей,Kochubey,44.39,46.55,196,south,https://1muslimapp.com/en/prayer-times/kochubey/
+kogalym,RU,Kogalym,Когалым,Когалым,Kogalim,62.26696,74.54435,226,south-west,https://1muslimapp.com/en/prayer-times/kogalym/
+kolomna,RU,Kolomna,Коломна,Коломна,Kolomna,55.079,38.778,178,south,https://1muslimapp.com/en/prayer-times/kolomna/
+kommunarka,RU,Kommunarka,Коммунарка,Коммунарка,Kommunarka,55.5694,37.4744,176,south,https://1muslimapp.com/en/prayer-times/kommunarka/
+komsomolsk-on-amur,RU,Komsomolsk-on-Amur,Комсомольск-на-Амуре,Комсомольск-на-Амуре,Komsomolsk-na-Amure,50.56582,136.96689,289,west,https://1muslimapp.com/en/prayer-times/komsomolsk-on-amur/
+korkmaskala,RU,Korkmaskala,Коркмаскала,Коркмаскала,Korkmaskala,43.0228,47.2933,198,south,https://1muslimapp.com/en/prayer-times/korkmaskala/
+korolev,RU,Korolyov,Королёв,Королёв,Korolyov,55.9162,37.8545,177,south,https://1muslimapp.com/en/prayer-times/korolev/
+koshehabl,RU,Koshehabl,Кошехабль,Кошехабль,Koshexabl,44.90012,40.50289,182,south,https://1muslimapp.com/en/prayer-times/koshehabl/
+kostroma,RU,Kostroma,Кострома,Кострома,Kostroma,57.77686,40.97019,182,south,https://1muslimapp.com/en/prayer-times/kostroma/
+kotelniki,RU,Kotelniki,Котельники,Котельники,Kotelniki,55.6618,37.8672,177,south,https://1muslimapp.com/en/prayer-times/kotelniki/
+kozet,RU,Kozet,Козет,Козет,Kozet,44.99056,38.99376,178,south,https://1muslimapp.com/en/prayer-times/kozet/
+krasnodar,RU,Krasnodar,Краснодар,Краснодар,Krasnodar,45.03867,38.98732,178,south,https://1muslimapp.com/en/prayer-times/krasnodar/
+krasnogorsk,RU,Krasnogorsk,Красногорск,Красногорск,Krasnogorsk,55.8318,37.3295,176,south,https://1muslimapp.com/en/prayer-times/krasnogorsk/
+krasnoturyinsk,RU,Krasnoturyinsk,Краснотурьинск,Краснотурьинск,Krasnoturinsk,59.76667,60.2,210,south-west,https://1muslimapp.com/en/prayer-times/krasnoturyinsk/
+krasnoyarsk,RU,Krasnoyarsk,Красноярск,Красноярск,Krasnoyarsk,56.01667,92.89298,251,west,https://1muslimapp.com/en/prayer-times/krasnoyarsk/
+kstovo,RU,Kstovo,Кстово,Кстово,Kstovo,56.15,44.2,187,south,https://1muslimapp.com/en/prayer-times/kstovo/
+kukmor,RU,Kukmor,Кукмор,Кукмор,Kukmor,56.18758,50.89641,198,south,https://1muslimapp.com/en/prayer-times/kukmor/
+kumertau,RU,Kumertau,Кумертау,Кумертау,Kumertau,52.75619,55.7967,208,south-west,https://1muslimapp.com/en/prayer-times/kumertau/
+kurchaloy,RU,Kurchaloy,Курчалой,Курчалой,Kurchaloy,43.2083,46.0845,195,south,https://1muslimapp.com/en/prayer-times/kurchaloy/
+kurgan,RU,Kurgan,Курган,Курган,Kurgan,55.46408,65.3063,220,south-west,https://1muslimapp.com/en/prayer-times/kurgan/
+kurkent,RU,Kurkent,Куркент,Куркент,Kurkent,41.71179,48.11479,202,south,https://1muslimapp.com/en/prayer-times/kurkent/
+kursavka,RU,Kursavka,Курсавка,Курсавка,Kursavka,44.46042,42.50437,186,south,https://1muslimapp.com/en/prayer-times/kursavka/
+kursk,RU,Kursk,Курск,Курск,Kursk,51.70911,36.16061,173,south,https://1muslimapp.com/en/prayer-times/kursk/
+kuznetsk,RU,Kuznetsk,Кузнецк,Кузнецк,Kuznetsk,53.1184,46.5846,192,south,https://1muslimapp.com/en/prayer-times/kuznetsk/
+kyzyl,RU,Kyzyl,Кызыл,Кызыл,Kizil,51.71464,94.45745,255,west,https://1muslimapp.com/en/prayer-times/kyzyl/
+labytnangi,RU,Labytnangi,Лабытнанги,Лабытнанги,Labitnangi,66.66088,66.37993,214,south-west,https://1muslimapp.com/en/prayer-times/labytnangi/
+laishevo,RU,Laishevo,Лаишево,Лаишево,Laishevo,55.3944,49.605,196,south,https://1muslimapp.com/en/prayer-times/laishevo/
+lakha-varanda,RU,Lakha-Varanda,Лаха-Варанда,Лаха-Варанда,Laxa-Varanda,43.0438,45.7073,195,south,https://1muslimapp.com/en/prayer-times/lakha-varanda/
+lakkha-nevre,RU,Lakkha-Nevre,Лакха-Невре,Лакха-Невре,Lakxa-Nevre,43.6158,45.237,193,south,https://1muslimapp.com/en/prayer-times/lakkha-nevre/
+laksky-district,RU,Laksky district,Лакский район,Лакский район,Lakskiy rayon,42.14426,47.08231,199,south,https://1muslimapp.com/en/prayer-times/laksky-district/
+leninaul,RU,Leninaul,Ленинаул,Ленинаул,Leninaul,43.09199,46.57372,197,south,https://1muslimapp.com/en/prayer-times/leninaul/
+leninogorsk,RU,Leninogorsk,Лениногорск,Лениногорск,Leninogorsk,54.5931,52.4971,201,south,https://1muslimapp.com/en/prayer-times/leninogorsk/
+lensk,RU,Lensk,Ленск,Ленск,Lensk,60.72129,114.90271,268,west,https://1muslimapp.com/en/prayer-times/lensk/
+lesosibirsk,RU,Lesosibirsk,Лесосибирск,Лесосибирск,Lesosibirsk,58.21312,92.42366,249,west,https://1muslimapp.com/en/prayer-times/lesosibirsk/
+levashi-district,RU,Levashi (Levashi district),Леваши (Левашинский район),Леваши (ноҳияи Леваши),Levashi (Levashi tumani),42.43279,47.30576,199,south,https://1muslimapp.com/en/prayer-times/levashi-district/
+likino-dulyovo,RU,Likino-Dulyovo,Ликино-Дулёво,Ликино-Дулёво,Likino-Dulyovo,55.7083,38.9578,179,south,https://1muslimapp.com/en/prayer-times/likino-dulyovo/
+lipetsk,RU,Lipetsk,Липецк,Липецк,Lipetsk,52.61166,39.5984,180,south,https://1muslimapp.com/en/prayer-times/lipetsk/
+lobnya,RU,Lobnya,Лобня,Лобня,Lobnya,56.0128,37.4747,176,south,https://1muslimapp.com/en/prayer-times/lobnya/
+lopatino,RU,Lopatino,Лопатино,Лопатино,Lopatino,52.621,45.8034,191,south,https://1muslimapp.com/en/prayer-times/lopatino/
+losino-petrovsky,RU,Losino-Petrovsky,Лосино-Петровский,Лосино-Петровский,Losino-Petrovskiy,55.871,38.2,177,south,https://1muslimapp.com/en/prayer-times/losino-petrovsky/
+lyantor,RU,Lyantor,Лянтор,Лянтор,Lyantor,61.6213,72.16463,224,south-west,https://1muslimapp.com/en/prayer-times/lyantor/
+lytkarino,RU,Lytkarino,Лыткарино,Лыткарино,Litkarino,55.5778,37.9033,177,south,https://1muslimapp.com/en/prayer-times/lytkarino/
+lyubertsy,RU,Lyubertsy,Люберцы,Люберцы,Lyubersi,55.6772,37.8932,177,south,https://1muslimapp.com/en/prayer-times/lyubertsy/
+lyuksemburg-dagestan,RU,Lyuksemburg,Люксембург,Люксембург,Lyuksemburg,43.6604,46.7425,197,south,https://1muslimapp.com/en/prayer-times/lyuksemburg-dagestan/
+madzhalis,RU,Madzhalis,Маджалис,Маджалис,Majalis,42.12,47.83,200,south,https://1muslimapp.com/en/prayer-times/madzhalis/
+magadan,RU,Magadan,Магадан,Магадан,Magadan,59.56079,150.83055,299,north-west,https://1muslimapp.com/en/prayer-times/magadan/
+magaramkent,RU,Magaramkent,Магарамкент,Магарамкент,Magaramkent,41.62,48.34,202,south,https://1muslimapp.com/en/prayer-times/magaramkent/
+magas,RU,Magas,Магас,Магас,Magas,43.1666,44.8048,192,south,https://1muslimapp.com/en/prayer-times/magas/
+magnitogorsk,RU,Magnitogorsk,Магнитогорск,Магнитогорск,Magnitogorsk,53.41003,59.00456,212,south-west,https://1muslimapp.com/en/prayer-times/magnitogorsk/
+makhachkala,RU,Makhachkala,Махачкала,Махачкала,Maxachkala,42.96774,47.51353,199,south,https://1muslimapp.com/en/prayer-times/makhachkala/
+malgobek,RU,Malgobek,Малгобек,Малгобек,Malgobek,43.5127,44.587,192,south,https://1muslimapp.com/en/prayer-times/malgobek/
+maloyaroslavets,RU,Maloyaroslavets,Малоярославец,Малоярославец,Maloyaroslavets,55.07334,36.21925,174,south,https://1muslimapp.com/en/prayer-times/maloyaroslavets/
+mamadysh,RU,Mamadysh,Мамадыш,Мамадыш,Mamadish,55.6945,51.4548,199,south,https://1muslimapp.com/en/prayer-times/mamadysh/
+mamedkala,RU,Mamedkala,Мамедкала,Мамедкала,Mamedkala,42.17,48.12,201,south,https://1muslimapp.com/en/prayer-times/mamedkala/
+manas,RU,Manas (Dagestan),Манас (Дагестан),Манас (Доғистон),Manas (Dogʻiston),42.74,47.69,200,south,https://1muslimapp.com/en/prayer-times/manas/
+maykop,RU,Maykop,Майкоп,Майкоп,Maykop,44.60193,40.1092,181,south,https://1muslimapp.com/en/prayer-times/maykop/
+mayrtup,RU,Mayrtup,Майртуп,Майртуп,Mayrtup,43.202,46.1347,196,south,https://1muslimapp.com/en/prayer-times/mayrtup/
+meleuz,RU,Meleuz,Мелеуз,Мелеуз,Meleuz,52.95914,55.92767,208,south-west,https://1muslimapp.com/en/prayer-times/meleuz/
+mendeleyevsk,RU,Mendeleyevsk,Менделеевск,Менделеевск,Mendeleyevsk,55.8945,52.3715,200,south,https://1muslimapp.com/en/prayer-times/mendeleyevsk/
+menzelinsk,RU,Menzelinsk,Мензелинск,Мензелинск,Menzelinsk,55.7112,53.1381,202,south,https://1muslimapp.com/en/prayer-times/menzelinsk/
+mesker-yurt,RU,Mesker-Yurt,Мескер-Юрт,Мескер-Юрт,Mesker-Yurt,43.255,45.9066,195,south,https://1muslimapp.com/en/prayer-times/mesker-yurt/
+mezhgorye,RU,Mezhgorye,Межгорье,Межгорье,Mejgorye,54.2416,57.97353,210,south-west,https://1muslimapp.com/en/prayer-times/mezhgorye/
+mikhaylov,RU,Mikhaylov,Михайлов,Михайлов,Mixaylov,54.2294,39.00769,179,south,https://1muslimapp.com/en/prayer-times/mikhaylov/
+milovka,RU,Milovka,Миловка,Миловка,Milovka,54.77828,55.82533,206,south-west,https://1muslimapp.com/en/prayer-times/milovka/
+mineralnye-vody,RU,Mineralnye Vody,Минеральные Воды,Минеральные Воды,Mineralniye Vodi,44.21,43.14,188,south,https://1muslimapp.com/en/prayer-times/mineralnye-vody/
+mogokh,RU,Mogokh,Могох,Могох,Mogox,42.56198,46.91139,198,south,https://1muslimapp.com/en/prayer-times/mogokh/
+moscow,RU,Moscow,Москва,Москва,Moskva,55.7538,37.61555,176,south,https://1muslimapp.com/en/prayer-times/moscow/
+moscow-region,RU,Moscow Oblast,Московская область,Вилояти Москва,Moskva viloyati,55.75,37.62,176,south,https://1muslimapp.com/en/prayer-times/moscow-region/
+mozdok,RU,Mozdok,Моздок,Моздок,Mozdok,43.75331,44.64901,192,south,https://1muslimapp.com/en/prayer-times/mozdok/
+mozhaysk,RU,Mozhaysk,Можайск,Можайск,Mojaysk,55.506,36.024,174,south,https://1muslimapp.com/en/prayer-times/mozhaysk/
+muni,RU,Muni,Муни,Муни,Muni,42.67994,46.30913,196,south,https://1muslimapp.com/en/prayer-times/muni/
+muravlenko,RU,Muravlenko,Муравленко,Муравленко,Muravlenko,63.79328,74.52536,225,south-west,https://1muslimapp.com/en/prayer-times/muravlenko/
+murino,RU,Murino,Мурино,Мурино,Murino,60.05,30.44,166,south,https://1muslimapp.com/en/prayer-times/murino/
+murmansk,RU,Murmansk,Мурманск,Мурманск,Murmansk,68.95781,33.08305,172,south,https://1muslimapp.com/en/prayer-times/murmansk/
+muslyumovo,RU,Muslyumovo,Муслюмово,Муслюмово,Muslyumovo,55.2952,53.1917,202,south,https://1muslimapp.com/en/prayer-times/muslyumovo/
+mytishchi,RU,Mytishchi,Мытищи,Мытищи,Mitishchi,55.9105,37.7364,177,south,https://1muslimapp.com/en/prayer-times/mytishchi/
+naberezhnye-chelny,RU,Naberezhnye Chelny,Набережные Челны,Набережные Челны,Naberejniye Chelni,55.7185,52.37371,200,south,https://1muslimapp.com/en/prayer-times/naberezhnye-chelny/
+nakhabino,RU,Nakhabino,Нахабино,Нахабино,Naxabino,55.84,37.177,176,south,https://1muslimapp.com/en/prayer-times/nakhabino/
+nalchik,RU,Nalchik,Нальчик,Нальчик,Nalchik,43.49781,43.60881,189,south,https://1muslimapp.com/en/prayer-times/nalchik/
+naro-fominsk,RU,Naro-Fominsk,Наро-Фоминск,Наро-Фоминск,Naro-Fominsk,55.3875,36.7331,175,south,https://1muslimapp.com/en/prayer-times/naro-fominsk/
+naryan-mar,RU,Naryan-Mar,Нарьян-Мар,Нарьян-Мар,Naryan-Mar,67.66936,53.1084,197,south,https://1muslimapp.com/en/prayer-times/naryan-mar/
+naurskaya,RU,Naurskaya,Наурская,Наурская,Naurskaya,43.6523,45.3106,193,south,https://1muslimapp.com/en/prayer-times/naurskaya/
+nazran,RU,Nazran,Назрань,Назрань,Nazran,43.21774,44.77625,192,south,https://1muslimapp.com/en/prayer-times/nazran/
+neftekamsk,RU,Neftekamsk,Нефтекамск,Нефтекамск,Neftekamsk,56.08848,54.24775,203,south-west,https://1muslimapp.com/en/prayer-times/neftekamsk/
+neftekumsk,RU,Neftekumsk,Нефтекумск,Нефтекумск,Neftekumsk,44.7503,44.98879,192,south,https://1muslimapp.com/en/prayer-times/neftekumsk/
+nefteyugansk,RU,Nefteyugansk,Нефтеюганск,Нефтеюганск,Nefteyugansk,61.0978,72.58172,225,south-west,https://1muslimapp.com/en/prayer-times/nefteyugansk/
+nema,RU,Nema,Нема,Нема,Nema,57.50722,50.50747,197,south,https://1muslimapp.com/en/prayer-times/nema/
+neryungri,RU,Neryungri,Нерюнгри,Нерюнгри,Neryungri,56.66221,124.70544,278,west,https://1muslimapp.com/en/prayer-times/neryungri/
+nesterovskaya,RU,Nesterovskaya,Нестеровская,Нестеровская,Nesterovskaya,43.24,45.06,193,south,https://1muslimapp.com/en/prayer-times/nesterovskaya/
+neverkino,RU,Neverkino,Неверкино,Неверкино,Neverkino,52.7868,46.7398,192,south,https://1muslimapp.com/en/prayer-times/neverkino/
+nevinnomyssk,RU,Nevinnomyssk,Невинномысск,Невинномысск,Nevinnomissk,44.63784,41.95087,185,south,https://1muslimapp.com/en/prayer-times/nevinnomyssk/
+nizhnee-inhelo,RU,Nizhnee Inhelo,Нижнее Инхело,Нижнее Инхело,Nijneye Inxelo,42.64563,46.2521,196,south,https://1muslimapp.com/en/prayer-times/nizhnee-inhelo/
+nizhnekamsk,RU,Nizhnekamsk,Нижнекамск,Нижнекамск,Nijnekamsk,55.61238,51.8472,200,south,https://1muslimapp.com/en/prayer-times/nizhnekamsk/
+nizhnevartovsk,RU,Nizhnevartovsk,Нижневартовск,Нижневартовск,Nijnevartovsk,60.94325,76.54359,230,south-west,https://1muslimapp.com/en/prayer-times/nizhnevartovsk/
+nizhneye-kazanishche,RU,Nizhneye Kazanishche,Нижнее Казанище,Нижнее Казанище,Nijneye Kazanishche,42.75,47.13,198,south,https://1muslimapp.com/en/prayer-times/nizhneye-kazanishche/
+nizhniy-tagil,RU,Nizhniy Tagil,Нижний Тагил,Нижний Тагил,Nijniy Tagil,57.9215,59.9816,210,south-west,https://1muslimapp.com/en/prayer-times/nizhniy-tagil/
+nizhny-novgorod,RU,Nizhny Novgorod,Нижний Новгород,Нижний Новгород,Nijniy Novgorod,56.29557,43.93625,187,south,https://1muslimapp.com/en/prayer-times/nizhny-novgorod/
+nizhnyaya-yelyuzan,RU,Nizhnyaya Yelyuzan,Нижняя Елюзань,Нижняя Елюзань,Nijnyaya Yelyuzan,53.09554,46.01717,191,south,https://1muslimapp.com/en/prayer-times/nizhnyaya-yelyuzan/
+noginsk,RU,Noginsk,Ногинск,Ногинск,Noginsk,55.8536,38.4411,178,south,https://1muslimapp.com/en/prayer-times/noginsk/
+norilsk,RU,Norilsk,Норильск,Норильск,Norilsk,69.35573,88.18919,237,south-west,https://1muslimapp.com/en/prayer-times/norilsk/
+novaya-adygeya,RU,Novaya Adygeya,Новая Адыгея,Новая Адыгея,Novaya Adigeya,45.01476,38.92854,178,south,https://1muslimapp.com/en/prayer-times/novaya-adygeya/
+novocherkassk,RU,Novocherkassk,Новочеркасск,Новочеркасск,Novocherkassk,47.42,40.09,181,south,https://1muslimapp.com/en/prayer-times/novocherkassk/
+novokayakent,RU,Novokayakent,Новокаякент,Новокаякент,Novokayakent,42.3875,47.98667,201,south,https://1muslimapp.com/en/prayer-times/novokayakent/
+novokuznetsk,RU,Novokuznetsk,Новокузнецк,Новокузнецк,Novokuznetsk,53.75923,87.12109,247,south-west,https://1muslimapp.com/en/prayer-times/novokuznetsk/
+novorossiysk,RU,Novorossiysk,Новороссийск,Новороссийск,Novorossiysk,44.715,37.76199,175,south,https://1muslimapp.com/en/prayer-times/novorossiysk/
+novosheshminsk,RU,Novosheshminsk,Новошешминск,Новошешминск,Novosheshminsk,55.0598,51.2993,199,south,https://1muslimapp.com/en/prayer-times/novosheshminsk/
+novosibirsk,RU,Novosibirsk,Новосибирск,Новосибирск,Novosibirsk,55.00728,82.93556,241,south-west,https://1muslimapp.com/en/prayer-times/novosibirsk/
+novy-urengoy,RU,Novy Urengoy,Новый Уренгой,Новый Уренгой,Noviy Urengoy,66.09697,76.67098,226,south-west,https://1muslimapp.com/en/prayer-times/novy-urengoy/
+novye-atagi,RU,Novye Atagi,Новые Атаги,Новые Атаги,Noviye Atagi,43.1336,45.7757,195,south,https://1muslimapp.com/en/prayer-times/novye-atagi/
+noyabrsk,RU,Noyabrsk,Ноябрьск,Ноябрьск,Noyabrsk,63.18397,75.44792,227,south-west,https://1muslimapp.com/en/prayer-times/noyabrsk/
+nurlat,RU,Nurlat,Нурлат,Нурлат,Nurlat,54.41875,50.81933,198,south,https://1muslimapp.com/en/prayer-times/nurlat/
+nytva,RU,Nytva,Нытва,Нытва,Nitva,57.93311,55.34683,204,south-west,https://1muslimapp.com/en/prayer-times/nytva/
+obninsk,RU,Obninsk,Обнинск,Обнинск,Obninsk,55.0968,36.6101,175,south,https://1muslimapp.com/en/prayer-times/obninsk/
+odintsovo,RU,Odintsovo,Одинцово,Одинцово,Odinsovo,55.678,37.2777,176,south,https://1muslimapp.com/en/prayer-times/odintsovo/
+oktyabrskoye,RU,Oktyabrskoye,Октябрьское,Октябрьское,Oktyabrskoye,42.9815,46.0845,196,south,https://1muslimapp.com/en/prayer-times/oktyabrskoye/
+oktyabrsky,RU,Oktyabrsky,Октябрьский,Октябрьский,Oktyabrskiy,54.47716,53.48989,203,south-west,https://1muslimapp.com/en/prayer-times/oktyabrsky/
+omsk,RU,Omsk,Омск,Омск,Omsk,54.98849,73.32294,230,south-west,https://1muslimapp.com/en/prayer-times/omsk/
+orekhovo-zuyevo,RU,Orekhovo-Zuyevo,Орехово-Зуево,Орехово-Зуево,Orexovo-Zuyevo,55.806,38.981,179,south,https://1muslimapp.com/en/prayer-times/orekhovo-zuyevo/
+orenburg,RU,Orenburg,Оренбург,Оренбург,Orenburg,51.76626,55.10038,207,south-west,https://1muslimapp.com/en/prayer-times/orenburg/
+orsk,RU,Orsk,Орск,Орск,Orsk,51.21388,58.54417,213,south-west,https://1muslimapp.com/en/prayer-times/orsk/
+oryol,RU,Oryol,Орёл,Орёл,Oryol,52.96675,36.06284,173,south,https://1muslimapp.com/en/prayer-times/oryol/
+oyskhara,RU,Oyskhara,Ойсхара,Ойсхара,Oysxara,43.2674,46.2539,196,south,https://1muslimapp.com/en/prayer-times/oyskhara/
+pallasovka,RU,Pallasovka,Палласовка,Палласовка,Pallasovka,50.04273,46.88896,194,south,https://1muslimapp.com/en/prayer-times/pallasovka/
+paraul,RU,Paraul,Параул,Параул,Paraul,42.74083,47.35278,199,south,https://1muslimapp.com/en/prayer-times/paraul/
+pavlovskaya-sloboda,RU,Pavlovskaya Sloboda,Павловская Слобода,Павловская Слобода,Pavlovskaya Sloboda,55.815,37.085,175,south,https://1muslimapp.com/en/prayer-times/pavlovskaya-sloboda/
+pavlovsky-posad,RU,Pavlovsky Posad,Павловский Посад,Павловский Посад,Pavlovskiy Posad,55.7806,38.65,178,south,https://1muslimapp.com/en/prayer-times/pavlovsky-posad/
+penza,RU,Penza,Пенза,Пенза,Penza,53.2272,45.00016,189,south,https://1muslimapp.com/en/prayer-times/penza/
+perekop,RU,Perekop,Ор Къапу,Ор Къапу,Or Kʼapu,46.1605,33.6932,167,south,https://1muslimapp.com/en/prayer-times/perekop/
+perm,RU,Perm,Пермь,Пермь,Perm,58.02861,56.26703,205,south-west,https://1muslimapp.com/en/prayer-times/perm/
+pervouralsk,RU,Pervouralsk,Первоуральск,Первоуральск,Pervouralsk,56.91,59.94,211,south-west,https://1muslimapp.com/en/prayer-times/pervouralsk/
+pestretsy,RU,Pestretsy,Пестрецы,Пестрецы,Pestretsi,55.7444,49.7049,196,south,https://1muslimapp.com/en/prayer-times/pestretsy/
+petropavlovsk-kamchatskiy,RU,Petropavlovsk-Kamchatskiy,Петропавловск-Камчатский,Петропавловск-Камчатский,Petropavlovsk-Kamchatskiy,53.0404,158.67697,305,north-west,https://1muslimapp.com/en/prayer-times/petropavlovsk-kamchatskiy/
+petrozavodsk,RU,Petrozavodsk,Петрозаводск,Петрозаводск,Petrozavodsk,61.77784,34.36435,172,south,https://1muslimapp.com/en/prayer-times/petrozavodsk/
+podlipki,RU,Podlipki,Подлипки,Подлипки,Podlipki,55.04127,41.23929,182,south,https://1muslimapp.com/en/prayer-times/podlipki/
+podolsk,RU,Podolsk,Подольск,Подольск,Podolsk,55.4311,37.5455,176,south,https://1muslimapp.com/en/prayer-times/podolsk/
+pokachi,RU,Pokachi,Покачи,Покачи,Pokachi,61.75,75.58333,228,south-west,https://1muslimapp.com/en/prayer-times/pokachi/
+priyutovo,RU,Priyutovo,Приютово,Приютово,Priyutovo,53.90335,53.93153,204,south-west,https://1muslimapp.com/en/prayer-times/priyutovo/
+pronsk,RU,Pronsk,Пронск,Пронск,Pronsk,54.10964,39.534,179,south,https://1muslimapp.com/en/prayer-times/pronsk/
+pskov,RU,Pskov,Псков,Псков,Pskov,57.81663,28.33477,162,south,https://1muslimapp.com/en/prayer-times/pskov/
+pugachyov,RU,Pugachyov,Пугачёв,Пугачёв,Pugachyov,52.02728,48.79944,196,south,https://1muslimapp.com/en/prayer-times/pugachyov/
+pushkino,RU,Pushkino,Пушкино,Пушкино,Pushkino,56.0106,37.8472,177,south,https://1muslimapp.com/en/prayer-times/pushkino/
+pyatigorsk,RU,Pyatigorsk,Пятигорск,Пятигорск,Pyatigorsk,44.04991,43.03953,188,south,https://1muslimapp.com/en/prayer-times/pyatigorsk/
+pyt-yakh,RU,Pyt-Yakh,Пыть-Ях,Пыть-Ях,Pit-Yax,60.72727,72.82072,225,south-west,https://1muslimapp.com/en/prayer-times/pyt-yakh/
+raduzhny,RU,Raduzhny,Радужный,Радужный,Radujniy,62.10359,77.47571,230,south-west,https://1muslimapp.com/en/prayer-times/raduzhny/
+rakhata,RU,Rakhata,Рахата,Рахата,Raxata,42.69189,46.14357,196,south,https://1muslimapp.com/en/prayer-times/rakhata/
+ramenskoye,RU,Ramenskoye,Раменское,Раменское,Ramenskoye,55.567,38.2303,177,south,https://1muslimapp.com/en/prayer-times/ramenskoye/
+razdolnoye,RU,Razdolnoye,Раздольное-Акшейх,Раздольное-Акшейх,Razdolnoye-Aksheyx,45.75783,33.26757,165,south,https://1muslimapp.com/en/prayer-times/razdolnoye/
+reutov,RU,Reutov,Реутов,Реутов,Reutov,55.76,37.855,177,south,https://1muslimapp.com/en/prayer-times/reutov/
+rostov-on-don,RU,Rostov-on-Don,Ростов-на-Дону,Ростов-на-Дону,Rostov-na-Donu,47.23473,39.69993,180,south,https://1muslimapp.com/en/prayer-times/rostov-on-don/
+ruza,RU,Ruza,Руза,Руза,Ruza,55.7019,36.1953,174,south,https://1muslimapp.com/en/prayer-times/ruza/
+ryazan,RU,Ryazan,Рязань,Рязань,Ryazan,54.60947,39.71221,180,south,https://1muslimapp.com/en/prayer-times/ryazan/
+rybnaya-sloboda,RU,Rybnaya Sloboda,Рыбная Слобода,Рыбная Слобода,Ribnaya Sloboda,55.4445,50.2048,197,south,https://1muslimapp.com/en/prayer-times/rybnaya-sloboda/
+sagasi-deybuk,RU,Sagasi-Deybuk,Сагаси-Дейбук,Сагаси-Дейбук,Sagasi-Deybuk,42.50944,47.84278,200,south,https://1muslimapp.com/en/prayer-times/sagasi-deybuk/
+salavat,RU,Salavat,Салават,Салават,Salavat,53.36165,55.92468,207,south-west,https://1muslimapp.com/en/prayer-times/salavat/
+salekhard,RU,Salekhard,Салехард,Салехард,Salexard,66.54997,66.60279,214,south-west,https://1muslimapp.com/en/prayer-times/salekhard/
+salym,RU,Salym,Салым,Салым,Salim,60.07583,71.46889,224,south-west,https://1muslimapp.com/en/prayer-times/salym/
+samara,RU,Samara,Самара,Самара,Samara,53.24151,50.22116,198,south,https://1muslimapp.com/en/prayer-times/samara/
+samashki,RU,Samashki,Самашки,Самашки,Samashki,43.29,45.3024,194,south,https://1muslimapp.com/en/prayer-times/samashki/
+saransk,RU,Saransk,Саранск,Саранск,Saransk,54.19975,45.17438,189,south,https://1muslimapp.com/en/prayer-times/saransk/
+saratov,RU,Saratov,Саратов,Саратов,Saratov,51.59184,45.9605,191,south,https://1muslimapp.com/en/prayer-times/saratov/
+sarmanovo,RU,Sarmanovo,Сарманово,Сарманово,Sarmanovo,55.2487,52.6448,201,south,https://1muslimapp.com/en/prayer-times/sarmanovo/
+sasovo,RU,Sasovo,Сасово,Сасово,Sasovo,54.35192,41.85512,183,south,https://1muslimapp.com/en/prayer-times/sasovo/
+sergach,RU,Sergach,Сергач,Сергач,Sergach,55.5219,45.4666,189,south,https://1muslimapp.com/en/prayer-times/sergach/
+sergiyev-posad,RU,Sergiyev Posad,Сергиев Посад,Сергиев Посад,Sergiyev Posad,56.3,38.1333,177,south,https://1muslimapp.com/en/prayer-times/sergiyev-posad/
+serpukhov,RU,Serpukhov,Серпухов,Серпухов,Serpuxov,54.914,37.416,176,south,https://1muslimapp.com/en/prayer-times/serpukhov/
+serzhen-yurt,RU,Serzhen-Yurt,Сержень-Юрт,Сержень-Юрт,Serjen-Yurt,43.1231,45.982,195,south,https://1muslimapp.com/en/prayer-times/serzhen-yurt/
+sestroretsk,RU,Sestroretsk,Сестрорецк,Сестрорецк,Sestroretsk,60.1,29.97,165,south,https://1muslimapp.com/en/prayer-times/sestroretsk/
+shalazhi,RU,Shalazhi,Шалажи,Шалажи,Shalaji,43.1002,45.3569,194,south,https://1muslimapp.com/en/prayer-times/shalazhi/
+shali,RU,Shali,Шали,Шали,Shali,43.1435,45.9043,195,south,https://1muslimapp.com/en/prayer-times/shali/
+shatoy,RU,Shatoy,Шатой,Шатой,Shatoy,42.867,45.683,195,south,https://1muslimapp.com/en/prayer-times/shatoy/
+shauri,RU,Shauri,Шаури,Шаури,Shauri,42.27078,45.93977,196,south,https://1muslimapp.com/en/prayer-times/shauri/
+shchelkovo,RU,Shchyolkovo,Щёлково,Щёлково,Shchyolkovo,55.921,37.991,177,south,https://1muslimapp.com/en/prayer-times/shchelkovo/
+shelkovskaya,RU,Shelkovskaya,Шелковская,Шелковская,Shelkovskaya,43.5072,46.334,196,south,https://1muslimapp.com/en/prayer-times/shelkovskaya/
+shendzhiy,RU,Shendzhiy,Щенджий,Щенджий,Shchenjiy,44.88118,39.06029,178,south,https://1muslimapp.com/en/prayer-times/shendzhiy/
+sibay,RU,Sibay,Сибай,Сибай,Sibay,52.71322,58.66778,212,south-west,https://1muslimapp.com/en/prayer-times/sibay/
+skhodnya,RU,Skhodnya,Сходня,Сходня,Sxodnya,55.95,37.3,176,south,https://1muslimapp.com/en/prayer-times/skhodnya/
+skopin,RU,Skopin,Скопин,Скопин,Skopin,53.82078,39.54527,180,south,https://1muslimapp.com/en/prayer-times/skopin/
+slavyansk-na-kubani,RU,Slavyansk-na-Kubani,Славянск-на-Кубани,Славянск-на-Кубани,Slavyansk-na-Kubani,45.2454,38.1408,176,south,https://1muslimapp.com/en/prayer-times/slavyansk-na-kubani/
+smolensk,RU,Smolensk,Смоленск,Смоленск,Smolensk,54.79007,32.05015,167,south,https://1muslimapp.com/en/prayer-times/smolensk/
+sochi,RU,Sochi,Сочи,Сочи,Sochi,43.63464,39.7189,180,south,https://1muslimapp.com/en/prayer-times/sochi/
+solnechnogorsk,RU,Solnechnogorsk,Солнечногорск,Солнечногорск,Solnechnogorsk,56.185,36.977,175,south,https://1muslimapp.com/en/prayer-times/solnechnogorsk/
+sosnovoborsk,RU,Sosnovoborsk,Сосновоборск,Сосновоборск,Sosnovoborsk,53.2936,46.2505,191,south,https://1muslimapp.com/en/prayer-times/sosnovoborsk/
+srednyaya-yelyuzan,RU,Srednyaya Yelyuzan,Средняя Елюзань,Средняя Елюзань,Srednyaya Yelyuzan,53.02336,45.9368,191,south,https://1muslimapp.com/en/prayer-times/srednyaya-yelyuzan/
+st-petersburg,RU,St Petersburg,Санкт-Петербург,Санкт-Петербург,Sankt-Peterburg,59.93335,30.33443,166,south,https://1muslimapp.com/en/prayer-times/st-petersburg/
+staraya-kupavna,RU,Staraya Kupavna,Старая Купавна,Старая Купавна,Staraya Kupavna,55.809,38.178,177,south,https://1muslimapp.com/en/prayer-times/staraya-kupavna/
+starobzhegokay,RU,Starobzhegokay,Старобжегокай,Старобжегокай,Starobjegokay,45.03543,38.89284,178,south,https://1muslimapp.com/en/prayer-times/starobzhegokay/
+starogladovskaya,RU,Starogladovskaya,Старогладовская,Старогладовская,Starogladovskaya,43.6368,46.417,196,south,https://1muslimapp.com/en/prayer-times/starogladovskaya/
+staroye-drozhzhanoye,RU,Staroye Drozhzhanoye,Старое Дрожжаное,Старое Дрожжаное,Staroye Drojjanoye,54.7222,47.5746,193,south,https://1muslimapp.com/en/prayer-times/staroye-drozhzhanoye/
+stary-oskol,RU,Stary Oskol,Старый Оскол,Старый Оскол,Stariy Oskol,51.29784,37.83792,176,south,https://1muslimapp.com/en/prayer-times/stary-oskol/
+starye-atagi,RU,Starye Atagi,Старые Атаги,Старые Атаги,Stariye Atagi,43.1228,45.7421,195,south,https://1muslimapp.com/en/prayer-times/starye-atagi/
+stavropol,RU,Stavropol,Ставрополь,Ставрополь,Stavropol,45.04545,41.96809,185,south,https://1muslimapp.com/en/prayer-times/stavropol/
+sterlitamak,RU,Sterlitamak,Стерлитамак,Стерлитамак,Sterlitamak,53.6304,55.93082,207,south-west,https://1muslimapp.com/en/prayer-times/sterlitamak/
+strezhevoy,RU,Strezhevoy,Стрежевой,Стрежевой,Strejevoy,60.72756,77.52143,231,south-west,https://1muslimapp.com/en/prayer-times/strezhevoy/
+stupino,RU,Stupino,Ступино,Ступино,Stupino,54.887,38.078,177,south,https://1muslimapp.com/en/prayer-times/stupino/
+sudak,RU,Sudak,Судак,Судак,Sudak,44.89762,33.88143,166,south,https://1muslimapp.com/en/prayer-times/sudak/
+sunzha,RU,Sunzha,Сунжа,Сунжа,Sunja,43.3135,45.0506,193,south,https://1muslimapp.com/en/prayer-times/sunzha/
+surgut,RU,Surgut,Сургут,Сургут,Surgut,61.25579,73.3842,226,south-west,https://1muslimapp.com/en/prayer-times/surgut/
+syktyvkar,RU,Syktyvkar,Сыктывкар,Сыктывкар,Siktivkar,61.64755,50.83332,196,south,https://1muslimapp.com/en/prayer-times/syktyvkar/
+syzran,RU,Syzran,Сызрань,Сызрань,Sizran,53.14984,48.3983,195,south,https://1muslimapp.com/en/prayer-times/syzran/
+tad-magitl,RU,Tad-Magitl,Тад-Магитль,Тад-Магитль,Tad-Magitl,42.55438,46.34665,197,south,https://1muslimapp.com/en/prayer-times/tad-magitl/
+takhtamukai,RU,Takhtamukai,Тахтамукай,Тахтамукай,Taxtamukay,44.92318,38.99508,178,south,https://1muslimapp.com/en/prayer-times/takhtamukai/
+talinka,RU,Talinka,Талинка,Талинка,Talinka,61.55,66.43333,217,south-west,https://1muslimapp.com/en/prayer-times/talinka/
+tambov,RU,Tambov,Тамбов,Тамбов,Tambov,52.72319,41.44228,183,south,https://1muslimapp.com/en/prayer-times/tambov/
+tangi-chu,RU,Tangi-Chu,Танги-Чу,Танги-Чу,Tangi-Chu,43.0716,45.5155,194,south,https://1muslimapp.com/en/prayer-times/tangi-chu/
+tarko-sale,RU,Tarko-Sale,Тарко-Сале,Тарко-Сале,Tarko-Sale,64.91431,77.76646,228,south-west,https://1muslimapp.com/en/prayer-times/tarko-sale/
+tarumovka,RU,Tarumovka,Тарумовка,Тарумовка,Tarumovka,44.07271,46.53972,196,south,https://1muslimapp.com/en/prayer-times/tarumovka/
+temryuk,RU,Temryuk,Темрюк,Темрюк,Temryuk,45.2697,37.38851,174,south,https://1muslimapp.com/en/prayer-times/temryuk/
+terek,RU,Terek,Терек,Терек,Terek,43.48,44.14,191,south,https://1muslimapp.com/en/prayer-times/terek/
+terekli-mekteb,RU,Terekli-Mekteb,Терекли-Мектеб,Терекли-Мектеб,Terekli-Mekteb,44.17,45.87,194,south,https://1muslimapp.com/en/prayer-times/terekli-mekteb/
+terskoye,RU,Terskoye,Терское,Терское,Terskoye,43.5521,45.6001,194,south,https://1muslimapp.com/en/prayer-times/terskoye/
+tetyushi,RU,Tetyushi,Тетюши,Тетюши,Tetyushi,54.9276,48.8881,195,south,https://1muslimapp.com/en/prayer-times/tetyushi/
+tissi-shava,RU,Tissi-Shava,Тисси-Шава,Тисси-Шава,Tissi-Shava,42.49058,46.14173,196,south,https://1muslimapp.com/en/prayer-times/tissi-shava/
+tlokh,RU,Tlokh,Тлох,Тлох,Tlox,42.67596,46.46631,197,south,https://1muslimapp.com/en/prayer-times/tlokh/
+tobolsk,RU,Tobolsk,Тобольск,Тобольск,Tobolsk,58.19962,68.26332,221,south-west,https://1muslimapp.com/en/prayer-times/tobolsk/
+tolstikovo,RU,Tolstikovo,Толстиково,Толстиково,Tolstikovo,54.7912,41.6677,183,south,https://1muslimapp.com/en/prayer-times/tolstikovo/
+tolstoy-yurt,RU,Tolstoy-Yurt,Толстой-Юрт,Толстой-Юрт,Tolstoy-Yurt,43.4467,45.7757,195,south,https://1muslimapp.com/en/prayer-times/tolstoy-yurt/
+tolyatti,RU,Tolyatti,Тольятти,Тольятти,Tolyatti,53.50842,49.4196,197,south,https://1muslimapp.com/en/prayer-times/tolyatti/
+tomilino,RU,Tomilino,Томилино,Томилино,Tomilino,55.6556,37.9528,177,south,https://1muslimapp.com/en/prayer-times/tomilino/
+tomsk,RU,Tomsk,Томск,Томск,Tomsk,56.50095,84.99259,242,south-west,https://1muslimapp.com/en/prayer-times/tomsk/
+tsentora-yurt,RU,Tsentora-Yurt,Центора-Юрт,Центора-Юрт,Sentora-Yurt,43.3159,45.8294,195,south,https://1muslimapp.com/en/prayer-times/tsentora-yurt/
+tsiyab-tsoloda,RU,Tsiyab-Tsoloda,Цияб-Цолода,Цияб-Цолода,Siyab-Soloda,43.24095,46.42541,196,south,https://1muslimapp.com/en/prayer-times/tsiyab-tsoloda/
+tsotsin-yurt,RU,Tsotsin-Yurt,Цоцин-Юрт,Цоцин-Юрт,Sotsin-Yurt,43.2371,46.0069,195,south,https://1muslimapp.com/en/prayer-times/tsotsin-yurt/
+tsuntinsky-district,RU,Tsuntinsky district,Цунтинский район,Цунтинский район,Suntinskiy rayon,42.19931,45.66699,195,south,https://1muslimapp.com/en/prayer-times/tsuntinsky-district/
+tsurib,RU,Tsurib,Цуриб,Цуриб,Surib,42.23822,46.83437,198,south,https://1muslimapp.com/en/prayer-times/tsurib/
+tsvakilkolo,RU,Tsvakilkolo,Цвакилколо,Цвакилколо,Svakilkolo,42.55237,46.35432,197,south,https://1muslimapp.com/en/prayer-times/tsvakilkolo/
+tuapse,RU,Tuapse,Туапсе,Туапсе,Tuapse,44.10639,39.08066,178,south,https://1muslimapp.com/en/prayer-times/tuapse/
+tuchkovo,RU,Tuchkovo,Тучково,Тучково,Tuchkovo,55.601,36.47,174,south,https://1muslimapp.com/en/prayer-times/tuchkovo/
+tuimazy,RU,Tuimazy,Туймазы,Туймазы,Tuymazi,54.59616,53.66617,203,south-west,https://1muslimapp.com/en/prayer-times/tuimazy/
+tula,RU,Tula,Тула,Тула,Tula,54.20412,37.61886,176,south,https://1muslimapp.com/en/prayer-times/tula/
+tver,RU,Tver,Тверь,Тверь,Tver,56.85855,35.9174,174,south,https://1muslimapp.com/en/prayer-times/tver/
+tyrnyauz,RU,Tyrnyauz,Тырныауз,Тырныауз,Tirniauz,43.39,42.92,188,south,https://1muslimapp.com/en/prayer-times/tyrnyauz/
+tyulyachi,RU,Tyulyachi,Тюлячи,Тюлячи,Tyulyachi,55.8779,50.2882,197,south,https://1muslimapp.com/en/prayer-times/tyulyachi/
+tyumen,RU,Tyumen,Тюмень,Тюмень,Tyumen,57.15947,65.52609,219,south-west,https://1muslimapp.com/en/prayer-times/tyumen/
+uchaly,RU,Uchaly,Учалы,Учалы,Uchali,54.3165,59.37915,212,south-west,https://1muslimapp.com/en/prayer-times/uchaly/
+uchkeken,RU,Uchkeken,Учкекен,Учкекен,Uchkeken,43.93379,42.47575,186,south,https://1muslimapp.com/en/prayer-times/uchkeken/
+ufa,RU,Ufa,Уфа,Уфа,Ufa,54.73857,55.97231,206,south-west,https://1muslimapp.com/en/prayer-times/ufa/
+ukhta,RU,Ukhta,Ухта,Ухта,Uxta,63.56722,53.74744,199,south,https://1muslimapp.com/en/prayer-times/ukhta/
+ulan-ude,RU,Ulan-Ude,Улан-Удэ,Улан-Удэ,Ulan-Ude,51.82346,107.60712,267,west,https://1muslimapp.com/en/prayer-times/ulan-ude/
+ulyanovsk,RU,Ulyanovsk,Ульяновск,Ульяновск,Ulyanovsk,54.31818,48.38361,195,south,https://1muslimapp.com/en/prayer-times/ulyanovsk/
+untsukul,RU,Untsukul,Унцукуль,Унцукуль,Unsukul,42.71128,46.79339,197,south,https://1muslimapp.com/en/prayer-times/untsukul/
+urus-martan,RU,Urus-Martan,Урус-Мартан,Урус-Мартан,Urus-Martan,43.1311,45.5408,194,south,https://1muslimapp.com/en/prayer-times/urus-martan/
+urussu,RU,Urussu,Уруссу,Уруссу,Urussu,54.5944,53.4762,203,south-west,https://1muslimapp.com/en/prayer-times/urussu/
+usinsk,RU,Usinsk,Усинск,Усинск,Usinsk,65.99917,57.52457,203,south-west,https://1muslimapp.com/en/prayer-times/usinsk/
+ust-omchug,RU,Ust-Omchug,Усть-Омчуг,Усть-Омчуг,Ust-Omchug,61.14994,149.63345,297,north-west,https://1muslimapp.com/en/prayer-times/ust-omchug/
+vankor,RU,Vankor,Ванкор,Ванкор,Vankor,67.80431,83.55588,233,south-west,https://1muslimapp.com/en/prayer-times/vankor/
+vedeno,RU,Vedeno,Ведено,Ведено,Vedeno,42.9659,46.1119,196,south,https://1muslimapp.com/en/prayer-times/vedeno/
+veliky-novgorod,RU,Veliky Novgorod,Великий Новгород,Великий Новгород,Velikiy Novgorod,58.52768,31.27015,167,south,https://1muslimapp.com/en/prayer-times/veliky-novgorod/
+verkhniy-uslon,RU,Verkhniy Uslon,Верхний Услон,Верхний Услон,Verxniy Uslon,55.7612,49.0382,195,south,https://1muslimapp.com/en/prayer-times/verkhniy-uslon/
+verkhnyaya-pyshma,RU,Verkhnyaya Pyshma,Верхняя Пышма,Верхняя Пышма,Verxnyaya Pishma,56.9706,60.5822,212,south-west,https://1muslimapp.com/en/prayer-times/verkhnyaya-pyshma/
+vidnoye,RU,Vidnoye,Видное,Видное,Vidnoye,55.552,37.706,176,south,https://1muslimapp.com/en/prayer-times/vidnoye/
+vinogradnoye,RU,Vinogradnoye,Виноградное,Виноградное,Vinogradnoye,43.4656,45.8547,195,south,https://1muslimapp.com/en/prayer-times/vinogradnoye/
+vladikavkaz,RU,Vladikavkaz,Владикавказ,Владикавказ,Vladikavkaz,43.03494,44.65925,192,south,https://1muslimapp.com/en/prayer-times/vladikavkaz/
+vladimir,RU,Vladimir,Владимир,Владимир,Vladimir,56.1429,40.4153,181,south,https://1muslimapp.com/en/prayer-times/vladimir/
+vladivostok,RU,Vladivostok,Владивосток,Владивосток,Vladivostok,43.12105,131.88941,287,west,https://1muslimapp.com/en/prayer-times/vladivostok/
+vnukovo,RU,Vnukovo,Внуково,Внуково,Vnukovo,55.61,37.29,176,south,https://1muslimapp.com/en/prayer-times/vnukovo/
+volgograd,RU,Volgograd,Волгоград,Волгоград,Volgograd,48.70093,44.51056,189,south,https://1muslimapp.com/en/prayer-times/volgograd/
+vologda,RU,Vologda,Вологда,Вологда,Vologda,59.21787,39.89812,180,south,https://1muslimapp.com/en/prayer-times/vologda/
+volokolamsk,RU,Volokolamsk,Волоколамск,Волоколамск,Volokolamsk,56.0356,35.9583,174,south,https://1muslimapp.com/en/prayer-times/volokolamsk/
+volzhsk,RU,Volzhsk,Волжск,Волжск,Voljsk,55.87,48.36,194,south,https://1muslimapp.com/en/prayer-times/volzhsk/
+volzhsky,RU,Volzhsky,Волжский,Волжский,Voljskiy,48.7858,44.7797,190,south,https://1muslimapp.com/en/prayer-times/volzhsky/
+vorkuta,RU,Vorkuta,Воркута,Воркута,Vorkuta,67.49661,64.06001,211,south-west,https://1muslimapp.com/en/prayer-times/vorkuta/
+voronezh,RU,Voronezh,Воронеж,Воронеж,Voronej,51.67549,39.20894,179,south,https://1muslimapp.com/en/prayer-times/voronezh/
+voronin-island,RU,Voronin Island,Остров Воронина,Остров Воронина,Ostrov Voronina,78.20164,93.65832,238,south-west,https://1muslimapp.com/en/prayer-times/voronin-island/
+voskresensk,RU,Voskresensk,Воскресенск,Воскресенск,Voskresensk,55.3172,38.6525,178,south,https://1muslimapp.com/en/prayer-times/voskresensk/
+vsevolozhsk,RU,Vsevolozhsk,Всеволожск,Всеволожск,Vsevolojsk,60.02,30.645,166,south,https://1muslimapp.com/en/prayer-times/vsevolozhsk/
+vyatskiye-polyany,RU,Vyatskiye Polyany,Вятские Поляны,Вятские Поляны,Vyatskiye Polyani,56.22,51.07,198,south,https://1muslimapp.com/en/prayer-times/vyatskiye-polyany/
+vyngapurovskiy,RU,Vyngapurovskiy,Вынгапуровский,Вынгапуровский,Vingapurovskiy,62.98611,76.98667,229,south-west,https://1muslimapp.com/en/prayer-times/vyngapurovskiy/
+vysokaya-gora,RU,Vysokaya Gora,Высокая Гора,Высокая Гора,Visokaya Gora,55.9074,49.3568,196,south,https://1muslimapp.com/en/prayer-times/vysokaya-gora/
+yablonovsky,RU,Yablonovsky,Яблоновский,Яблоновский,Yablonovskiy,44.99208,38.90094,178,south,https://1muslimapp.com/en/prayer-times/yablonovsky/
+yakhroma,RU,Yakhroma,Яхрома,Яхрома,Yaxroma,56.289,37.483,176,south,https://1muslimapp.com/en/prayer-times/yakhroma/
+yakutsk,RU,Yakutsk,Якутск,Якутск,Yakutsk,62.03502,129.67537,280,west,https://1muslimapp.com/en/prayer-times/yakutsk/
+yalta,RU,Yalta,Ялта,Ялта,Yalta,44.50177,34.12503,167,south,https://1muslimapp.com/en/prayer-times/yalta/
+yanaul,RU,Yanaul,Янаул,Янаул,Yanaul,56.26496,54.92983,204,south-west,https://1muslimapp.com/en/prayer-times/yanaul/
+yaroslavl,RU,Yaroslavl,Ярославль,Ярославль,Yaroslavl,57.62594,39.88479,180,south,https://1muslimapp.com/en/prayer-times/yaroslavl/
+yekaterinburg,RU,Yekaterinburg,Екатеринбург,Екатеринбург,Yekaterinburg,56.83716,60.60742,212,south-west,https://1muslimapp.com/en/prayer-times/yekaterinburg/
+yelabuga,RU,Yelabuga,Елабуга,Елабуга,Yelabuga,55.7612,52.0882,200,south,https://1muslimapp.com/en/prayer-times/yelabuga/
+yessentuki,RU,Yessentuki,Ессентуки,Ессентуки,Yessentuki,44.0444,42.8606,187,south,https://1muslimapp.com/en/prayer-times/yessentuki/
+yevpatoriya,RU,Yevpatoriya,Евпатория,Евпатория,Yevpatoriya,45.20798,33.32419,165,south,https://1muslimapp.com/en/prayer-times/yevpatoriya/
+yoshkar-ola,RU,Yoshkar-Ola,Йошкар-Ола,Йошкар-Ола,Yoshkar-Ola,56.63955,47.88414,193,south,https://1muslimapp.com/en/prayer-times/yoshkar-ola/
+yugorsk,RU,Yugorsk,Югорск,Югорск,Yugorsk,61.3138,63.34277,213,south-west,https://1muslimapp.com/en/prayer-times/yugorsk/
+yuzhno-sakhalinsk,RU,Yuzhno-Sakhalinsk,Южно-Сахалинск,Южно-Сахалинск,Yujno-Saxalinsk,46.96389,142.7347,294,north-west,https://1muslimapp.com/en/prayer-times/yuzhno-sakhalinsk/
+yuzhno-sukhokumsk,RU,Yuzhno-Sukhokumsk,Южно-Сухокумск,Южно-Сухокумск,Yujno-Suxokumsk,44.66023,45.64693,194,south,https://1muslimapp.com/en/prayer-times/yuzhno-sukhokumsk/
+zainsk,RU,Zainsk,Заинск,Заинск,Zainsk,55.2895,52.01325,200,south,https://1muslimapp.com/en/prayer-times/zainsk/
+zavetnoye,RU,Zavetnoye,Заветное,Заветное,Zavetnoye,47.11885,43.88122,189,south,https://1muslimapp.com/en/prayer-times/zavetnoye/
+zelenodolsk,RU,Zelenodolsk,Зеленодольск,Зеленодольск,Zelenodolsk,55.8446,48.5716,194,south,https://1muslimapp.com/en/prayer-times/zelenodolsk/
+zelenograd,RU,Zelenograd,Зеленоград,Зеленоград,Zelenograd,55.9825,37.1814,176,south,https://1muslimapp.com/en/prayer-times/zelenograd/
+zelenokumsk,RU,Zelenokumsk,Зеленокумск,Зеленокумск,Zelenokumsk,44.41,43.88,190,south,https://1muslimapp.com/en/prayer-times/zelenokumsk/
+zeya,RU,Zeya,Зея,Зея,Zeya,53.73587,127.25828,281,west,https://1muslimapp.com/en/prayer-times/zeya/
+zheleznodorozhny,RU,Zheleznodorozhny (Balashikha),Железнодорожный (Балашиха),Железнодорожный (Балашиха),Jeleznodorojniy (Balashixa),55.744,38.0168,177,south,https://1muslimapp.com/en/prayer-times/zheleznodorozhny/
+zhukovsky,RU,Zhukovsky,Жуковский,Жуковский,Jukovskiy,55.599,38.116,177,south,https://1muslimapp.com/en/prayer-times/zhukovsky/
+znamenskoye,RU,Znamenskoye,Знаменское,Знаменское,Znamenskoye,43.6753,45.1243,193,south,https://1muslimapp.com/en/prayer-times/znamenskoye/
+zvenigorod,RU,Zvenigorod,Звенигород,Звенигород,Zvenigorod,55.73,36.855,175,south,https://1muslimapp.com/en/prayer-times/zvenigorod/
+stockholm,SE,Stockholm,Стокгольм,,,59.32509,18.07055,148,south-east,https://1muslimapp.com/en/prayer-times/stockholm/
+asht,TJ,Asht,Ашт,Ашт,,40.71589,70.12329,242,south-west,https://1muslimapp.com/en/prayer-times/asht/
+ayni,TJ,Ayni,Айни,Айнӣ,,39.39586,68.52514,242,south-west,https://1muslimapp.com/en/prayer-times/ayni/
+qurgonteppa,TJ,Bokhtar (Qurgonteppa),Бохтар (Курган-Тюбе),Бохтар,,37.84501,68.79945,245,south-west,https://1muslimapp.com/en/prayer-times/qurgonteppa/
+dushanbe,TJ,Dushanbe,Душанбе,Душанбе,,38.55877,68.7864,244,south-west,https://1muslimapp.com/en/prayer-times/dushanbe/
+hisor,TJ,Hisor,Гиссар,Ҳисор,,38.53,68.55,244,south-west,https://1muslimapp.com/en/prayer-times/hisor/
+isfara,TJ,Isfara,Исфара,Исфара,,40.12013,70.61572,244,south-west,https://1muslimapp.com/en/prayer-times/isfara/
+istaravshan,TJ,Istaravshan,Истаравшан,Истаравшан,,39.87629,69.0255,242,south-west,https://1muslimapp.com/en/prayer-times/istaravshan/
+istiklol,TJ,Istiklol,Истиклол,Истиқлол,,40.58634,69.65109,242,south-west,https://1muslimapp.com/en/prayer-times/istiklol/
+khorog,TJ,Khorog,Харог,Хоруғ,,37.49986,71.51664,249,west,https://1muslimapp.com/en/prayer-times/khorog/
+khujand,TJ,Khujand,Худжанд,Хуҷанд,,40.26752,69.64574,242,south-west,https://1muslimapp.com/en/prayer-times/khujand/
+konibodom,TJ,Konibodom,Канибадам,Конибодом,,40.29558,70.3967,243,south-west,https://1muslimapp.com/en/prayer-times/konibodom/
+kulob,TJ,Kulob,Куляб,Кӯлоб,,37.92918,69.7261,246,south-west,https://1muslimapp.com/en/prayer-times/kulob/
+murghab,TJ,Murghab,Мургаб,Мурғоб,,38.18132,73.96695,250,west,https://1muslimapp.com/en/prayer-times/murghab/
+panjakent,TJ,Panjakent,Пенджикент,Панҷакент,,39.49214,67.58334,241,south-west,https://1muslimapp.com/en/prayer-times/panjakent/
+rasht,TJ,Rasht,Рашт,Рашт,,39.13663,69.91752,244,south-west,https://1muslimapp.com/en/prayer-times/rasht/
+shahrtuz,TJ,Shahrtuz,Шахритус,Шаҳритус,,37.2713,68.10359,245,south-west,https://1muslimapp.com/en/prayer-times/shahrtuz/
+tursunzade,TJ,Tursunzoda,Турсунзаде,Турсунзода,,38.5108,68.23,243,south-west,https://1muslimapp.com/en/prayer-times/tursunzade/
+vahdat,TJ,Vahdat,Вахдат,Ваҳдат,,38.56,69.01,244,south-west,https://1muslimapp.com/en/prayer-times/vahdat/
+vorukh,TJ,Vorukh,Ворух,Ворух,,39.84078,70.6342,244,south-west,https://1muslimapp.com/en/prayer-times/vorukh/
+yovon,TJ,Yovon,Яван,Ёвон,,38.31,69.04,244,south-west,https://1muslimapp.com/en/prayer-times/yovon/
+adana,TR,Adana,Адана,,,36.9923,35.3801,165,south,https://1muslimapp.com/en/prayer-times/adana/
+adapazari,TR,Adapazari,Адапазары,,,40.7757,30.4548,155,south-east,https://1muslimapp.com/en/prayer-times/adapazari/
+adiyaman,TR,Adıyaman,Адыяман,,,37.7559,38.3327,175,south,https://1muslimapp.com/en/prayer-times/adiyaman/
+afyonkarahisar,TR,Afyonkarahisar,Афьон-Карахисар,,,38.7505,30.5935,153,south-east,https://1muslimapp.com/en/prayer-times/afyonkarahisar/
+aksaray,TR,Aksaray,Аксарай,,,38.3588,34.0882,162,south,https://1muslimapp.com/en/prayer-times/aksaray/
+amasya,TR,Amasya,Амасья,,,40.6425,35.8882,169,south,https://1muslimapp.com/en/prayer-times/amasya/
+ankara,TR,Ankara,Анкара,,,39.93329,32.85952,160,south,https://1muslimapp.com/en/prayer-times/ankara/
+antalya,TR,Antalya,Анталья,,,36.8921,30.7384,150,south-east,https://1muslimapp.com/en/prayer-times/antalya/
+ardahan,TR,Ardahan,Ардаган,,,41.1092,42.755,188,south,https://1muslimapp.com/en/prayer-times/ardahan/
+artvin,TR,Artvin,Артвин,,,41.1749,41.8744,186,south,https://1muslimapp.com/en/prayer-times/artvin/
+aydin,TR,Aydın,Айдын,,,37.83,27.9008,145,south-east,https://1muslimapp.com/en/prayer-times/aydin/
+agri,TR,Ağrı,Агры,,,39.715,43.1093,190,south,https://1muslimapp.com/en/prayer-times/agri/
+balikesir,TR,Balıkesir,Балыкесир,,,39.6436,27.9393,147,south-east,https://1muslimapp.com/en/prayer-times/balikesir/
+bartin,TR,Bartın,Бартын,,,41.6308,32.365,160,south,https://1muslimapp.com/en/prayer-times/bartin/
+batman,TR,Batman,Батман,,,37.8755,41.1884,184,south,https://1muslimapp.com/en/prayer-times/batman/
+bayburt,TR,Bayburt,Байбурт,,,40.2521,40.2827,181,south,https://1muslimapp.com/en/prayer-times/bayburt/
+bilecik,TR,Bilecik,Биледжик,,,40.1357,30.0342,153,south-east,https://1muslimapp.com/en/prayer-times/bilecik/
+bingol,TR,Bingöl,Бингёль,,,38.8786,40.5567,182,south,https://1muslimapp.com/en/prayer-times/bingol/
+bitlis,TR,Bitlis,Битлис,,,38.3924,42.1717,187,south,https://1muslimapp.com/en/prayer-times/bitlis/
+bolu,TR,Bolu,Болу,,,40.7258,31.655,158,south,https://1muslimapp.com/en/prayer-times/bolu/
+burdur,TR,Burdur,Бурдур,,,37.7087,30.3384,151,south-east,https://1muslimapp.com/en/prayer-times/burdur/
+bursa,TR,Bursa,Бурса,,,40.1759,29.1217,151,south-east,https://1muslimapp.com/en/prayer-times/bursa/
+denizli,TR,Denizli,Денизли,,,37.7654,29.1426,148,south-east,https://1muslimapp.com/en/prayer-times/denizli/
+diyarbakir,TR,Diyarbakır,Диярбакыр,,,37.9032,40.2917,182,south,https://1muslimapp.com/en/prayer-times/diyarbakir/
+duzce,TR,Düzce,Дюздже,,,40.8342,31.2132,157,south-east,https://1muslimapp.com/en/prayer-times/duzce/
+edirne,TR,Edirne,Эдирне,,,41.6707,26.6144,147,south-east,https://1muslimapp.com/en/prayer-times/edirne/
+elazig,TR,Elazığ,Элязыг,,,38.6588,39.2717,178,south,https://1muslimapp.com/en/prayer-times/elazig/
+erzincan,TR,Erzincan,Эрзинджан,,,39.7456,39.3959,179,south,https://1muslimapp.com/en/prayer-times/erzincan/
+erzurum,TR,Erzurum,Эрзурум,,,39.9022,41.3306,184,south,https://1muslimapp.com/en/prayer-times/erzurum/
+eskisehir,TR,Eskişehir,Эскишехир,,,39.7691,30.5756,154,south-east,https://1muslimapp.com/en/prayer-times/eskisehir/
+gaziantep,TR,Gaziantep,Газиантеп,,,37.0589,37.4383,172,south,https://1muslimapp.com/en/prayer-times/gaziantep/
+giresun,TR,Giresun,Гиресун,,,40.8926,38.4717,176,south,https://1muslimapp.com/en/prayer-times/giresun/
+gumushane,TR,Gümüşhane,Гюмюшхане,,,40.452,39.5326,179,south,https://1muslimapp.com/en/prayer-times/gumushane/
+hakkari,TR,Hakkari,Хаккяри,,,37.5668,43.7956,193,south,https://1muslimapp.com/en/prayer-times/hakkari/
+hatay,TR,Hatay,Хатай,,,36.1921,36.2051,167,south,https://1muslimapp.com/en/prayer-times/hatay/
+isparta,TR,Isparta,Ыспарта,,,37.7589,30.6048,151,south-east,https://1muslimapp.com/en/prayer-times/isparta/
+istanbul,TR,Istanbul,Стамбул,,,41.00758,28.97899,152,south-east,https://1muslimapp.com/en/prayer-times/istanbul/
+izmit,TR,Izmit,Измит,,,40.7565,29.9965,154,south-east,https://1muslimapp.com/en/prayer-times/izmit/
+igdir,TR,Iğdır,Ыгдыр,,,39.9091,44.0881,192,south,https://1muslimapp.com/en/prayer-times/igdir/
+izmir,TR,İzmir,Измир,,,38.4258,27.2049,144,south-east,https://1muslimapp.com/en/prayer-times/izmir/
+kahramanmaras,TR,Kahramanmaraş,Кахраманмараш,,,37.5798,37.0002,171,south,https://1muslimapp.com/en/prayer-times/kahramanmaras/
+karabuk,TR,Karabük,Карабюк,,,41.1927,32.6881,161,south,https://1muslimapp.com/en/prayer-times/karabuk/
+karaman,TR,Karaman,Караман,,,37.1755,33.2718,158,south,https://1muslimapp.com/en/prayer-times/karaman/
+kars,TR,Kars,Карс,,,40.5995,43.1481,189,south,https://1muslimapp.com/en/prayer-times/kars/
+kastamonu,TR,Kastamonu,Кастамону,,,41.3759,33.8382,164,south,https://1muslimapp.com/en/prayer-times/kastamonu/
+kayseri,TR,Kayseri,Кайсери,,,38.7256,35.5384,167,south,https://1muslimapp.com/en/prayer-times/kayseri/
+kilis,TR,Kilis,Килис,,,36.7088,37.1716,171,south,https://1muslimapp.com/en/prayer-times/kilis/
+konya,TR,Konya,Конья,,,37.859,32.5384,157,south-east,https://1muslimapp.com/en/prayer-times/konya/
+kutahya,TR,Kütahya,Кютахья,,,39.41667,29.98333,152,south-east,https://1muslimapp.com/en/prayer-times/kutahya/
+kirklareli,TR,Kırklareli,Кыркларели,,,41.7274,27.2801,149,south-east,https://1muslimapp.com/en/prayer-times/kirklareli/
+kirikkale,TR,Kırıkkale,Кырыккале,,,39.8342,33.5687,162,south,https://1muslimapp.com/en/prayer-times/kirikkale/
+kirsehir,TR,Kırşehir,Кыршехир,,,39.1374,34.2159,163,south,https://1muslimapp.com/en/prayer-times/kirsehir/
+malatya,TR,Malatya,Малатья,,,38.059,38.0717,174,south,https://1muslimapp.com/en/prayer-times/malatya/
+manisa,TR,Manisa,Маниса,,,38.6256,27.4717,145,south-east,https://1muslimapp.com/en/prayer-times/manisa/
+mardin,TR,Mardin,Мардин,,,37.3089,40.7926,183,south,https://1muslimapp.com/en/prayer-times/mardin/
+mersin,TR,Mersin,Мерсин,,,36.7921,34.6715,162,south,https://1muslimapp.com/en/prayer-times/mersin/
+mugla,TR,Muğla,Мугла,,,37.2089,28.4216,145,south-east,https://1muslimapp.com/en/prayer-times/mugla/
+mus,TR,Muş,Муш,,,38.73333,41.49111,185,south,https://1muslimapp.com/en/prayer-times/mus/
+nevsehir,TR,Nevşehir,Невшехир,,,38.6173,34.7673,164,south,https://1muslimapp.com/en/prayer-times/nevsehir/
+nigde,TR,Niğde,Нигде,,,37.9581,34.7343,164,south,https://1muslimapp.com/en/prayer-times/nigde/
+ordu,TR,Ordu,Орду,,,40.9759,37.9382,175,south,https://1muslimapp.com/en/prayer-times/ordu/
+osmaniye,TR,Osmaniye,Османие,,,37.0671,36.305,168,south,https://1muslimapp.com/en/prayer-times/osmaniye/
+rize,TR,Rize,Ризе,,,41.0091,40.5715,182,south,https://1muslimapp.com/en/prayer-times/rize/
+samsun,TR,Samsun,Самсун,,,41.2792,36.385,171,south,https://1muslimapp.com/en/prayer-times/samsun/
+siirt,TR,Siirt,Сиирт,,,37.9173,42.0007,187,south,https://1muslimapp.com/en/prayer-times/siirt/
+sinop,TR,Sinop,Синоп,,,42.026,35.205,168,south,https://1muslimapp.com/en/prayer-times/sinop/
+sivas,TR,Sivas,Сивас,,,39.7424,37.0716,172,south,https://1muslimapp.com/en/prayer-times/sivas/
+tekirdag,TR,Tekirdağ,Текирдаг,,,40.9759,27.5716,148,south-east,https://1muslimapp.com/en/prayer-times/tekirdag/
+tokat,TR,Tokat,Токат,,,40.3022,36.6092,171,south,https://1muslimapp.com/en/prayer-times/tokat/
+trabzon,TR,Trabzon,Трабзон,,,40.9927,39.7884,180,south,https://1muslimapp.com/en/prayer-times/trabzon/
+tunceli,TR,Tunceli,Тунджели,,,39.0985,39.603,179,south,https://1muslimapp.com/en/prayer-times/tunceli/
+usak,TR,Uşak,Ушак,,,38.6757,29.455,150,south-east,https://1muslimapp.com/en/prayer-times/usak/
+van,TR,Van,Ван,,,38.494,43.4715,191,south,https://1muslimapp.com/en/prayer-times/van/
+yalova,TR,Yalova,Ялова,,,40.6482,29.3301,152,south-east,https://1muslimapp.com/en/prayer-times/yalova/
+yozgat,TR,Yozgat,Йозгат,,,39.8134,34.8634,166,south,https://1muslimapp.com/en/prayer-times/yozgat/
+zonguldak,TR,Zonguldak,Зонгулдак,,,41.4426,31.8384,159,south,https://1muslimapp.com/en/prayer-times/zonguldak/
+canakkale,TR,Çanakkale,Чанаккале,,,40.1425,26.4551,145,south-east,https://1muslimapp.com/en/prayer-times/canakkale/
+cankiri,TR,Çankırı,Чанкыры,,,40.5924,33.6717,163,south,https://1muslimapp.com/en/prayer-times/cankiri/
+corum,TR,Çorum,Чорум,,,40.9258,35.6551,168,south,https://1muslimapp.com/en/prayer-times/corum/
+sanliurfa,TR,Şanlıurfa,Шанлыурфа,,,37.1506,38.8466,177,south,https://1muslimapp.com/en/prayer-times/sanliurfa/
+sirnak,TR,Şırnak,Ширнак,,,37.5085,42.8494,190,south,https://1muslimapp.com/en/prayer-times/sirnak/
+cherkasy,UA,Cherkasy,Черкассы,,,49.44421,32.05991,165,south,https://1muslimapp.com/en/prayer-times/cherkasy/
+chernihiv,UA,Chernihiv,Чернигов,,,51.49761,31.28951,164,south,https://1muslimapp.com/en/prayer-times/chernihiv/
+chernivtsi,UA,Chernivtsi,Черновцы,,,48.29201,25.93577,153,south-east,https://1muslimapp.com/en/prayer-times/chernivtsi/
+dnipro,UA,Dnipro,Днепр,,,48.4653,35.04931,170,south,https://1muslimapp.com/en/prayer-times/dnipro/
+donetsk,UA,Donetsk,Донецк,,,48.01443,37.8043,176,south,https://1muslimapp.com/en/prayer-times/donetsk/
+ivano-frankivsk,UA,Ivano-Frankivsk,Ивано-Франковск,,,48.8887,24.70249,151,south-east,https://1muslimapp.com/en/prayer-times/ivano-frankivsk/
+kharkiv,UA,Kharkiv,Харьков,,,49.99303,36.23048,173,south,https://1muslimapp.com/en/prayer-times/kharkiv/
+kherson,UA,Kherson,Херсон,,,46.63541,32.61676,164,south,https://1muslimapp.com/en/prayer-times/kherson/
+khmelnytskyi,UA,Khmelnytskyi,Хмельницкий,,,49.42258,26.98737,155,south-east,https://1muslimapp.com/en/prayer-times/khmelnytskyi/
+kolomyya,UA,Kolomyya,Коломыя,,,48.53048,25.04124,151,south-east,https://1muslimapp.com/en/prayer-times/kolomyya/
+kostyantynivka,UA,Kostyantynivka,Константиновка,,,48.52457,37.70726,176,south,https://1muslimapp.com/en/prayer-times/kostyantynivka/
+kropyvnytskyi,UA,Kropyvnytskyi,Кропивницкий,,,48.50769,32.26234,165,south,https://1muslimapp.com/en/prayer-times/kropyvnytskyi/
+kyiv,UA,Kyiv,Киев,,,50.45026,30.52384,162,south,https://1muslimapp.com/en/prayer-times/kyiv/
+luhansk,UA,Luhansk,Луганск,,,48.57378,39.31024,179,south,https://1muslimapp.com/en/prayer-times/luhansk/
+lutsk,UA,Lutsk,Луцк,,,50.74662,25.3251,153,south-east,https://1muslimapp.com/en/prayer-times/lutsk/
+lviv,UA,Lviv,Львов,,,49.83777,24.02797,151,south-east,https://1muslimapp.com/en/prayer-times/lviv/
+mykolaiv,UA,Mykolaiv,Николаев,,,46.97394,31.99514,163,south,https://1muslimapp.com/en/prayer-times/mykolaiv/
+odessa,UA,Odessa,Одесса,,,46.48243,30.72289,160,south,https://1muslimapp.com/en/prayer-times/odessa/
+poltava,UA,Poltava,Полтава,,,49.58844,34.55144,170,south,https://1muslimapp.com/en/prayer-times/poltava/
+rivne,UA,Rivne,Ровно,,,50.61981,26.25147,155,south-east,https://1muslimapp.com/en/prayer-times/rivne/
+sevastopol,UA,Sevastopol,Севастополь,,,44.61691,33.52402,165,south,https://1muslimapp.com/en/prayer-times/sevastopol/
+simferopol,UA,Simferopol,Симферополь,,,44.95181,34.10198,167,south,https://1muslimapp.com/en/prayer-times/simferopol/
+ternopil,UA,Ternopil,Тернополь,,,49.55309,25.59491,153,south-east,https://1muslimapp.com/en/prayer-times/ternopil/
+uzhhorod,UA,Uzhhorod,Ужгород,,,48.62071,22.28751,147,south-east,https://1muslimapp.com/en/prayer-times/uzhhorod/
+zaporizhia,UA,Zaporizhia,Запорожье,,,47.83747,35.13792,170,south,https://1muslimapp.com/en/prayer-times/zaporizhia/
+zhytomyr,UA,Zhytomyr,Житомир,,,50.25519,28.65914,159,south,https://1muslimapp.com/en/prayer-times/zhytomyr/
+birmingham,UK,Birmingham,Бирмингем,,,52.4862,-1.8904,118,south-east,https://1muslimapp.com/en/prayer-times/birmingham/
+brighton,UK,Brighton,Брайтон,,,50.8225,-0.1372,118,south-east,https://1muslimapp.com/en/prayer-times/brighton/
+bristol,UK,Bristol,Бристоль,,,51.45451,-2.58791,116,south-east,https://1muslimapp.com/en/prayer-times/bristol/
+cambridge,UK,Cambridge,Кембридж,,,52.2053,0.1218,120,south-east,https://1muslimapp.com/en/prayer-times/cambridge/
+cardiff,UK,Cardiff,Кардифф,,,51.48158,-3.17909,116,south-east,https://1muslimapp.com/en/prayer-times/cardiff/
+exeter,UK,Exeter,Эксетер,,,50.7236,-3.52751,115,south-east,https://1muslimapp.com/en/prayer-times/exeter/
+leeds,UK,Leeds,Лидс,,,53.80128,-1.54857,119,south-east,https://1muslimapp.com/en/prayer-times/leeds/
+leicester,UK,Leicester,Лестер,,,52.6369,-1.1398,119,south-east,https://1muslimapp.com/en/prayer-times/leicester/
+liverpool,UK,Liverpool,Ливерпуль,,,53.40837,-2.99157,118,south-east,https://1muslimapp.com/en/prayer-times/liverpool/
+london,UK,London,Лондон,,,51.50735,-0.12776,119,south-east,https://1muslimapp.com/en/prayer-times/london/
+manchester,UK,Manchester,Манчестер,,,53.48076,-2.24263,118,south-east,https://1muslimapp.com/en/prayer-times/manchester/
+alameda-ca,US,Alameda CA,Аламида CA,,,37.77338,-122.27021,19,north,https://1muslimapp.com/en/prayer-times/alameda-ca/
+amarillo-tx,US,Amarillo TX,Амарилло TX,,,35.21131,-101.91082,39,north-east,https://1muslimapp.com/en/prayer-times/amarillo-tx/
+annandale-va,US,Annandale VA,Аннандейл VA,,,38.81252,-77.18328,56,north-east,https://1muslimapp.com/en/prayer-times/annandale-va/
+austin-tx,US,Austin TX,Остин TX,,,30.2832,-97.74434,43,north-east,https://1muslimapp.com/en/prayer-times/austin-tx/
+baton-rouge-la,US,Baton Rouge LA,Батон-Руж LA,,,30.44924,-91.10087,48,north-east,https://1muslimapp.com/en/prayer-times/baton-rouge-la/
+bridgeport-ct,US,Bridgeport CT,Бриджпорт CT,,,41.17346,-73.19797,59,north-east,https://1muslimapp.com/en/prayer-times/bridgeport-ct/
+bridgeview-il,US,Bridgeview IL,Бриджвью IL,,,41.72284,-87.80297,49,north-east,https://1muslimapp.com/en/prayer-times/bridgeview-il/
+brooklyn-ny,US,Brooklyn NY,Бруклин NY,,,40.60234,-74.0027,58,north-east,https://1muslimapp.com/en/prayer-times/brooklyn-ny/
+burlington-ma,US,Burlington MA,Берлингтон MA,,,42.48775,-71.2138,60,north-east,https://1muslimapp.com/en/prayer-times/burlington-ma/
+chesterfield-va,US,Chesterfield VA,Честерфилд VA,,,37.51513,-77.55368,56,north-east,https://1muslimapp.com/en/prayer-times/chesterfield-va/
+chicago-il,US,Chicago IL,Чикаго IL,,,41.9888,-87.69277,49,north-east,https://1muslimapp.com/en/prayer-times/chicago-il/
+conway-ar,US,Conway AR,Конуэй AR,,,35.07885,-92.44778,46,north-east,https://1muslimapp.com/en/prayer-times/conway-ar/
+cordova-tn,US,Cordova TN,Кордова TN,,,35.14538,-89.72173,48,north-east,https://1muslimapp.com/en/prayer-times/cordova-tn/
+east-lansing-mi,US,East Lansing MI,Ист-Лансинг MI,,,42.72414,-84.49468,51,north-east,https://1muslimapp.com/en/prayer-times/east-lansing-mi/
+ellicott-city-md,US,Ellicott City MD,Элликотт-Сити MD,,,39.2367,-76.8845,57,north-east,https://1muslimapp.com/en/prayer-times/ellicott-city-md/
+emporia-ks,US,Emporia KS,Эмпория KS,,,38.41195,-96.17912,43,north-east,https://1muslimapp.com/en/prayer-times/emporia-ks/
+fords-nj,US,Fords NJ,Фордс NJ,,,40.52986,-74.31522,58,north-east,https://1muslimapp.com/en/prayer-times/fords-nj/
+fort-collins-co,US,Fort Collins CO,Форт-Коллинс CO,,,40.56842,-105.09437,35,north-east,https://1muslimapp.com/en/prayer-times/fort-collins-co/
+greenville-nc,US,Greenville NC,Гринвилл NC,,,35.60241,-77.3749,57,north-east,https://1muslimapp.com/en/prayer-times/greenville-nc/
+groton-ct,US,Groton CT,Гротон CT,,,41.35486,-72.08284,60,north-east,https://1muslimapp.com/en/prayer-times/groton-ct/
+harrisonburg-va,US,Harrisonburg VA,Харрисонберг VA,,,38.44065,-78.84829,55,north-east,https://1muslimapp.com/en/prayer-times/harrisonburg-va/
+holland-oh,US,Holland OH,Холланд OH,,,41.62588,-83.70417,52,north-east,https://1muslimapp.com/en/prayer-times/holland-oh/
+honolulu-hi,US,Honolulu HI,Гонолулу HI,,,21.30851,-157.82138,337,north-west,https://1muslimapp.com/en/prayer-times/honolulu-hi/
+jamaica-ny,US,Jamaica NY,Джамейка NY,,,40.71258,-73.79573,59,north-east,https://1muslimapp.com/en/prayer-times/jamaica-ny/
+lexington-ky,US,Lexington KY,Лексингтон KY,,,38.07368,-84.47523,52,north-east,https://1muslimapp.com/en/prayer-times/lexington-ky/
+libertyville-il,US,Libertyville IL,Либертивилл IL,,,42.32793,-87.91314,48,north-east,https://1muslimapp.com/en/prayer-times/libertyville-il/
+lincolnwood-il,US,Lincolnwood IL,Линкольнвуд IL,,,41.998,-87.72611,49,north-east,https://1muslimapp.com/en/prayer-times/lincolnwood-il/
+los-angeles-ca,US,Los Angeles CA,Лос-Анджелес CA,,,34.18629,-118.52972,24,north-east,https://1muslimapp.com/en/prayer-times/los-angeles-ca/
+lutherville-md,US,Lutherville MD,Лютервилл MD,,,39.45205,-76.65467,57,north-east,https://1muslimapp.com/en/prayer-times/lutherville-md/
+manhattan-ks,US,Manhattan KS,Манхэттен KS,,,39.19266,-96.60424,42,north-east,https://1muslimapp.com/en/prayer-times/manhattan-ks/
+manor-tx,US,Manor TX,Мэнор TX,,,30.34271,-97.56346,44,north-east,https://1muslimapp.com/en/prayer-times/manor-tx/
+milwaukee-wi,US,Milwaukee WI,Милуоки WI,,,42.95892,-87.92992,48,north-east,https://1muslimapp.com/en/prayer-times/milwaukee-wi/
+monroeville-pa,US,Monroeville PA,Монровилл PA,,,40.43681,-79.78956,55,north-east,https://1muslimapp.com/en/prayer-times/monroeville-pa/
+morgantown-wv,US,Morgantown WV,Моргантаун WV,,,39.64983,-79.96185,54,north-east,https://1muslimapp.com/en/prayer-times/morgantown-wv/
+mountain-house-ca,US,Mountain House CA,Маунтин-Хаус CA,,,37.77626,-121.53226,20,north,https://1muslimapp.com/en/prayer-times/mountain-house-ca/
+new-haven-ct,US,New Haven CT,Нью-Хейвен CT,,,41.30913,-72.94297,59,north-east,https://1muslimapp.com/en/prayer-times/new-haven-ct/
+new-york-ny,US,New York NY,Нью-Йорк NY,,,40.75835,-73.91033,59,north-east,https://1muslimapp.com/en/prayer-times/new-york-ny/
+newark-nj,US,Newark NJ,Ньюарк NJ,,,40.75857,-74.18922,58,north-east,https://1muslimapp.com/en/prayer-times/newark-nj/
+pittsburgh-pa,US,Pittsburgh PA,Питтсбург PA,,,40.44878,-79.95575,54,north-east,https://1muslimapp.com/en/prayer-times/pittsburgh-pa/
+pittsfield-township-mi,US,Pittsfield Township MI,Питтсфилд MI,,,42.24906,-83.66133,52,north-east,https://1muslimapp.com/en/prayer-times/pittsfield-township-mi/
+portsmouth-nh,US,Portsmouth NH,Портсмут NH,,,43.06286,-70.77365,61,north-east,https://1muslimapp.com/en/prayer-times/portsmouth-nh/
+saint-johns-fl,US,Saint Johns FL,Сент-Джонс FL,,,30.10179,-81.48911,55,north-east,https://1muslimapp.com/en/prayer-times/saint-johns-fl/
+santa-clarita-ca,US,Santa Clarita CA,Санта-Кларита CA,,,34.46209,-118.48379,24,north-east,https://1muslimapp.com/en/prayer-times/santa-clarita-ca/
+sarasota-fl,US,Sarasota FL,Сарасота FL,,,27.37238,-82.50473,55,north-east,https://1muslimapp.com/en/prayer-times/sarasota-fl/
+seattle-wa,US,Seattle WA,Сиэтл WA,,,47.72009,-122.29416,18,north,https://1muslimapp.com/en/prayer-times/seattle-wa/
+shakopee-mn,US,Shakopee MN,Шакопи MN,,,44.79715,-93.52715,44,north-east,https://1muslimapp.com/en/prayer-times/shakopee-mn/
+springfield-il,US,Springfield IL,Спрингфилд IL,,,39.76195,-89.62487,47,north-east,https://1muslimapp.com/en/prayer-times/springfield-il/
+springfield-mo,US,Springfield MO,Спрингфилд MO,,,37.22682,-93.25314,45,north-east,https://1muslimapp.com/en/prayer-times/springfield-mo/
+tacoma-wa,US,Tacoma WA,Такома WA,,,47.22449,-122.46972,17,north,https://1muslimapp.com/en/prayer-times/tacoma-wa/
+thousand-oaks-ca,US,Thousand Oaks CA,Таузенд-Оукс CA,,,34.17851,-118.93342,23,north-east,https://1muslimapp.com/en/prayer-times/thousand-oaks-ca/
+tucson-az,US,Tucson AZ,Тусон AZ,,,32.23463,-110.95765,31,north-east,https://1muslimapp.com/en/prayer-times/tucson-az/
+west-richland-wa,US,West Richland WA,Уэст-Ричленд WA,,,46.27485,-119.34568,21,north,https://1muslimapp.com/en/prayer-times/west-richland-wa/
+weston-fl,US,Weston FL,Уэстон FL,,,26.09361,-80.36451,56,north-east,https://1muslimapp.com/en/prayer-times/weston-fl/
+andijan,UZ,Andijan,Андижан,,Andijon,40.78283,72.3307,245,south-west,https://1muslimapp.com/en/prayer-times/andijan/
+bukhara,UZ,Bukhara,Бухара,,Buxoro,39.77198,64.43345,236,south-west,https://1muslimapp.com/en/prayer-times/bukhara/
+fergana,UZ,Fergana,Фергана,,Fargʻona,40.3732,71.79782,245,south-west,https://1muslimapp.com/en/prayer-times/fergana/
+gulistan,UZ,Gulistan,Гулистан,,Guliston,40.49056,68.78115,241,south-west,https://1muslimapp.com/en/prayer-times/gulistan/
+jizzakh,UZ,Jizzakh,Джизак,,Jizzax,40.12291,67.88077,240,south-west,https://1muslimapp.com/en/prayer-times/jizzakh/
+khiva,UZ,Khiva,Хива,,Xiva,41.3892,60.3088,227,south-west,https://1muslimapp.com/en/prayer-times/khiva/
+kokand,UZ,Kokand,Коканд,,Qoʻqon,40.5342,70.88993,243,south-west,https://1muslimapp.com/en/prayer-times/kokand/
+margilan,UZ,Margilan,Маргилан,,Margʻilon,40.46677,71.69193,244,south-west,https://1muslimapp.com/en/prayer-times/margilan/
+namangan,UZ,Namangan,Наманган,,Namangan,41.0018,71.6405,244,south-west,https://1muslimapp.com/en/prayer-times/namangan/
+navoi,UZ,Navoi,Навои,,Navoiy,40.10279,65.36854,237,south-west,https://1muslimapp.com/en/prayer-times/navoi/
+nukus,UZ,Nukus,Нукус,,Nukus,42.46172,59.61663,224,south-west,https://1muslimapp.com/en/prayer-times/nukus/
+qarshi,UZ,Qarshi,Карши,,Qarshi,38.85949,65.78543,239,south-west,https://1muslimapp.com/en/prayer-times/qarshi/
+samarkand,UZ,Samarkand,Самарканд,,Samarqand,39.62678,66.97526,240,south-west,https://1muslimapp.com/en/prayer-times/samarkand/
+tashkent,UZ,Tashkent,Ташкент,,Toshkent,41.29898,69.24067,240,south-west,https://1muslimapp.com/en/prayer-times/tashkent/
+termiz,UZ,Termiz,Термиз,,Termiz,37.26087,67.30873,244,south-west,https://1muslimapp.com/en/prayer-times/termiz/
+urganch,UZ,Urganch,Урганч,,Urganch,41.53454,60.62526,227,south-west,https://1muslimapp.com/en/prayer-times/urganch/
